@@ -1,0 +1,128 @@
+{
+ "slug_asset": "rosinha-viegas",
+ "titulo": "Rosinha Viegas",
+ "centro": [
+  3064.0,
+  5241.0
+ ],
+ "giro_graus": 225.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0.6,
+   4.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1,
+   7
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": -2.4,
+   "y": 0.5,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 2.3,
+   "y": 0.7,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": -1.9,
+   "y": -1.5,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 1.9,
+   "y": -1.5,
+   "r": 0.25
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 2.3,
+   "w": 0.64
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.72,
+    0.2
+   ],
+   "b": [
+    0.52,
+    0.2
+   ],
+   "z0": 0.75,
+   "z1": 2.35,
+   "tex": "nm_rosinha",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.014
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.52,
+    -0.2
+   ],
+   "b": [
+    -0.72,
+    -0.2
+   ],
+   "z0": 0.75,
+   "z1": 2.35,
+   "tex": "nm_rosinha_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.014
+  },
+  {
+   "tipo": "malha",
+   "arq": "rosinha_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "rosinha_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

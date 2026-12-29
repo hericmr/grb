@@ -1,0 +1,244 @@
+{
+ "slug_asset": "policlinica-gonzaga",
+ "id_cartografia": "290",
+ "titulo": "Policlínica Gonzaga",
+ "centro": [
+  985.6,
+  3239.0
+ ],
+ "giro_graus": 96.0,
+ "raio_visivel": 380,
+ "raio_colisao": 45,
+ "distancia_lod": 100,
+ "excluir_pontos": [
+  [
+   990.1,
+   3241.2
+  ],
+  [
+   1002.2,
+   3239.3
+  ],
+  [
+   1002.1,
+   3246.4
+  ]
+ ],
+ "sem_arvores": [],
+ "spawn": {
+  "pos_local": [
+   3.0,
+   5.0
+  ],
+  "park_local": [
+   0,
+   9.5
+  ],
+  "foto_frente_local": [
+   5,
+   9
+  ],
+  "foto_frente_altura": 2.0,
+  "foto_iso_local": [
+   -12,
+   22
+  ],
+  "foto_iso_altura": 13
+ },
+ "gente": [
+  {
+   "x": 3.1,
+   "y": 2.6,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2c3f6a",
+   "calca": "#3a3a3e",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -1.6,
+   "y": 5.0,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#5a5f6a",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": -0.7,
+   "y": 5.0,
+   "z": 0,
+   "giro": 270,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#22262c",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": 5.4,
+   "y": -8.0,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#5a5f6a",
+   "pele": "#a46a45"
+  },
+  {
+   "x": 5.0,
+   "y": 3.6,
+   "z": 0,
+   "giro": 200,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#2f3a44",
+   "pele": "#e0b089"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -1.65,
+   "y": -6.5,
+   "l": 10.7,
+   "w": 13.0
+  },
+  {
+   "tipo": "ret",
+   "x": 7.425,
+   "y": -6.5,
+   "l": 0.35,
+   "w": 13.0
+  },
+  {
+   "tipo": "ret",
+   "x": 2.95,
+   "y": 0.175,
+   "l": 1.5,
+   "w": 0.35
+  },
+  {
+   "tipo": "ret",
+   "x": -2.5,
+   "y": -22.5,
+   "l": 9.0,
+   "w": 6.0
+  },
+  {
+   "tipo": "ret",
+   "x": -2.5,
+   "y": 0.7,
+   "l": 9.0,
+   "w": 1.4
+  },
+  {
+   "tipo": "ret",
+   "x": -2.5,
+   "y": 2.66,
+   "l": 9.0,
+   "w": 0.12
+  },
+  {
+   "tipo": "ret",
+   "x": -2.3,
+   "y": 3.375,
+   "l": 9.4,
+   "w": 1.25
+  },
+  {
+   "tipo": "circ",
+   "x": 8.4,
+   "y": 4.7,
+   "r": 0.3
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    2.2,
+    0.35
+   ],
+   "b": [
+    3.7,
+    0.35
+   ],
+   "z0": 0,
+   "z1": 7.9,
+   "tex": "poli_musgo",
+   "u1": 0.75,
+   "v0": 4.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.35,
+    0.02
+   ],
+   "b": [
+    1.35,
+    0.02
+   ],
+   "z0": 3.38,
+   "z1": 3.7,
+   "tex": "poli_gonzaga",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.06
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.3,
+    0
+   ],
+   "b": [
+    -1.7,
+    0
+   ],
+   "z0": 5.0,
+   "z1": 6.25,
+   "tex": "poli_gonzaga",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.16
+  },
+  {
+   "tipo": "malha",
+   "arq": "poligonzaga_predio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "poligonzaga_detalhes",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "poligonzaga_mato",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

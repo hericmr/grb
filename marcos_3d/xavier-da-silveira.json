@@ -1,0 +1,226 @@
+{
+ "slug_asset": "xavier-da-silveira",
+ "titulo": "Xavier da Silveira (Praça Nenê Ferreira Martins)",
+ "centro": [
+  1026,
+  3083
+ ],
+ "giro_graus": 188.0,
+ "raio_visivel": 380,
+ "raio_colisao": 32,
+ "distancia_lod": 100,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2,
+   6
+  ],
+  "park_local": [
+   4,
+   24
+  ],
+  "foto_frente_local": [
+   -3,
+   7
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   8,
+   10
+  ],
+  "foto_iso_altura": 6
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 4.7,
+   "w": 2.0
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 2.0,
+   "w": 4.7
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 1.75
+  },
+  {
+   "tipo": "circ",
+   "x": 4.327,
+   "y": -12.322,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -6.733,
+   "y": -11.98,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 6.287,
+   "y": 8.811,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -3.059,
+   "y": 14.164,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -14.474,
+   "y": 9.103,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -16.262,
+   "y": -0.744,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 14.661,
+   "y": -10.644,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": -4.796,
+   "y": -5.385,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": -8.217,
+   "y": 6.204,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 3.372,
+   "y": 9.624,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 12.509,
+   "y": 2.786,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 6.166,
+   "y": -6.421,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 16.835,
+   "y": -2.366,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": -12.055,
+   "y": 14.822,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": -15.116,
+   "y": -6.964,
+   "r": 0.16
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.5,
+    0.7
+   ],
+   "b": [
+    0.5,
+    0.7
+   ],
+   "z0": 2.9,
+   "z1": 3.65,
+   "tex": "nm_xavier",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.5,
+    -0.7
+   ],
+   "b": [
+    -0.5,
+    -0.7
+   ],
+   "z0": 2.9,
+   "z1": 3.65,
+   "tex": "nm_xavier_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "malha",
+   "arq": "xavier_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_mosaico",
+   "escala_uv": -1.6
+  },
+  {
+   "tipo": "malha",
+   "arq": "xavier_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "xavier_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "xavier_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "id_cartografia": "243",
+  "slug_asset": "monumento-maes-de-maio",
+  "titulo": "Monumento Mães de Maio",
+  "centro": [-3195.62, 1291.82],
+  "giro_graus": 34.1,
+  "raio_visivel": 500,
+  "raio_colisao": 60,
+  "distancia_lod": 135,
+  "excluir_pontos": [],
+  "spawn": {"pos_local": [0, 6], "park_local": [-6, 8], "foto_frente_local": [0, 7], "foto_frente_altura": 1.64, "foto_iso_local": [6, 7], "foto_iso_altura": 6},
+  "colisao": [
+    {"tipo": "circ", "x": -1.425, "y": 2.468, "r": 0.46},
+    {"tipo": "circ", "x": -2.468, "y": 1.425, "r": 0.46},
+    {"tipo": "circ", "x": -2.85, "y": -0.0, "r": 0.46},
+    {"tipo": "circ", "x": -2.468, "y": -1.425, "r": 0.46},
+    {"tipo": "circ", "x": -1.425, "y": -2.468, "r": 0.46},
+    {"tipo": "circ", "x": 0.0, "y": -2.85, "r": 0.46},
+    {"tipo": "circ", "x": 1.425, "y": -2.468, "r": 0.46},
+    {"tipo": "circ", "x": 2.468, "y": -1.425, "r": 0.46},
+    {"tipo": "circ", "x": 2.85, "y": -0.0, "r": 0.46},
+    {"tipo": "circ", "x": 2.468, "y": 1.425, "r": 0.46},
+    {"tipo": "circ", "x": 1.425, "y": 2.468, "r": 0.46},
+    {"tipo": "ret", "x": -5.32, "y": 0.2, "l": 0.58, "w": 2},
+    {"tipo": "ret", "x": 5.32, "y": 0.2, "l": 0.58, "w": 2}
+  ],
+  "pecas": [
+    {"tipo": "maes"}
+  ]
+}

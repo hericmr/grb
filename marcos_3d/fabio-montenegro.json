@@ -1,0 +1,130 @@
+{
+ "slug_asset": "fabio-montenegro",
+ "titulo": "Busto de Fábio Montenegro (jardim do Aquário)",
+ "centro": [
+  3186.6,
+  5960.2
+ ],
+ "giro_graus": 196,
+ "raio_visivel": 300,
+ "raio_colisao": 5,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   4.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   4.6
+  ],
+  "park_local": [
+   -14,
+   10
+  ],
+  "foto_frente_local": [
+   0.5,
+   4.2
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   4,
+   4
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.55
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "fabio_busto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "fabio_pilar",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "fabio_chapa",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.25,
+    0.276
+   ],
+   "b": [
+    0.25,
+    0.276
+   ],
+   "z0": 1.42,
+   "z1": 1.74,
+   "tex": "busto_fabio",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.006
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": -1.5,
+   "y": -0.7,
+   "z": 0,
+   "giro": -145.5,
+   "escala": 0.62
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": 1.5,
+   "y": -0.4,
+   "z": 0,
+   "giro": 145.5,
+   "escala": 0.55
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": 0.2,
+   "y": -1.8,
+   "z": 0,
+   "giro": 19.4,
+   "escala": 0.7
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": -2.3,
+   "y": 0.5,
+   "z": 0,
+   "giro": -223.1,
+   "escala": 0.45
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+# Quem vive em cada lugar. Pode editar à mão; o jogo lê ao abrir.
+#   lugar SLUG             começa um lugar (nomes em marcos_3d/)
+#   pessoa TRAJE/AÇÃO/OBJETO:COR ALTURA GIRO X Y [X Y ...]
+#     Posições em metros, no eixo do lugar. Giro 0 olha para +Y. Altura "-" usa o chão.
+#     Com mais de um ponto, a pessoa anda entre eles e para um pouco em cada um. Ação e objeto são opcionais.
+#   canoa ...              igual, mas remando
+#   elenco POSE TRAJE...   roupas e ações de quem já estava no modelo do lugar (dados/gente.txt)
+#   show                   de tempos em tempos a música para e todos aplaudem
+#   fala TEXTO             o que alguém diz quando você chega perto
+# Trajes em dados/trajes.txt; ações e objetos em mecanica/moradores.h.
+
+lugar morro-da-asa-delta-morro-do-voturua
+elenco em_pe piloto/voar piloto/vigiar instrutora/conversa turista/foto mochileiro/foto boemia/conversa instrutora/vigiar
+pessoa piloto/voar - 0 -5 12
+pessoa surfista/andar - 0 13 1 9 3 2 4 -8 8
+pessoa boemia/sentado-fala 0 0 -8 13.2
+fala Instrutora: Espera o vento encher a vela. Agora corre, corre!
+fala — Daqui dá pra ver Santos, São Vicente e o mundo todo.
+fala Piloto: Se o vento virar, a gente pousa lá no Itararé.
+
+lugar ilha-diana
+pessoa pescador/pescar - 0 -.6 23.8
+pessoa pescador-velho/remendar - 0 -8 2.4
+pessoa pescador-velho/pescar - 90 2.6 22.4
+pessoa marisqueira/andar - 0 -14 -2 -3 -1.5 6 -2.5 17 -4
+pessoa dona-do-bar/servir - 0 6.2 -7.6
+pessoa barqueiro/conversa - -70 2.6 2.2
+pessoa marisqueira/conversa - 100 4.2 2.4
+pessoa morador/beber-sentado - -20 -5.6 -10.7
+pessoa pescador/andar/remo - 0 27 .8 16 0 1 -.6 0 8 0 19
+pessoa marisqueira/varrer - 20 12.4 -7.4
+pessoa morador/andar/cachorro - 0 34 -1 22 .4 10 -3 -12 -2
+canoa pescador/remar/-:c8372d .10 90 -34 30 24 33 40 44 10 52 -30 46 -34 30
+canoa barqueiro/remar/-:3f8a5c .10 -90 38 20 16 26 -16 20 -40 26
+fala Pescador: Hoje tá dando parati. Senta aí e espera.
+fala — Aqui a gente só chega de barca, meu filho.
+fala Marisqueira: O mangue dá de comer, mas tem que respeitar a maré.
+fala — A rede rasgou de novo. Remenda hoje, pesca amanhã.
+
+lugar cemiterio-do-paqueta
+pessoa florista/vender/carrinho:4f8a4a - 0 -4.4 99.2
+pessoa viuva/rezar/flores - 90 -6.6 81
+pessoa enlutado/rezar/flores:f2d8dc - -90 6.8 70
+pessoa coveiro/varrer - 160 -1.6 78
+pessoa coveiro/andar/vassoura - 0 1.4 88 1.6 60 -1.4 34 -1.4 60
+pessoa viuva/andar/flores:e0486a - 0 -.8 93.4 -.6 74 .8 46 .8 20
+pessoa enlutado/ler - 185 2.2 52
+fala Florista: Crisântemo, palma, rosa. É pra família?
+fala Coveiro: Aqui tem barão do café e tem estivador. Tudo vizinho.
+fala — Todo sábado eu venho. Ele gostava de cravo branco.
+
+lugar marco-oficial-do-quilombo-do-jabaquara
+pessoa capoeirista/capoeira - -90 -4.95 9.2
+pessoa capoeirista-2/capoeira - 90 -3.25 9.2
+pessoa mestre/berimbau - -150 -5.8 11.6
+pessoa batuqueiro/pandeiro-em-pe/pandeiro - -120 -7 9.8
+pessoa dancarina/danca - 0 -1.9 5.2
+pessoa dancarina/aplauso-de-pe - 60 -2.7 6.9
+pessoa grafiteira/grafite/spray:e8ac2c - 180 3.3 -4.9
+pessoa professora/conversa - 20 -7.4 13.4
+fala Mestre: Ginga primeiro, menino. O golpe vem depois.
+fala — Quintino de Lacerda abriu este chão pra quem fugia.
+fala Grafiteira: Tô retocando o vermelho. O sol come tudo.
+
+lugar chorinho-no-aquario
+show
+elenco violao violonista/violao
+elenco cavaquinho cavaquinista/cavaquinho
+elenco flauta flautista/flauta
+elenco pandeiro pandeirista/pandeiro
+elenco sentado senhora-lilas/sentado senhor-polo/sentado senhora-azul/sentado sambista/sentado visitante/sentado senhora-lilas/sentado-fala enlutado/sentado boemia/sentado senhor-polo/sentado-fala morador/sentado turista/sentado professora/sentado dona-do-bar/sentado torcedor/beber-sentado
+pessoa boemia/samba - 200 5.9 -1.7
+pessoa sambista/samba - 160 6.9 -2.2
+pessoa garcom/andar/bandeja - 0 -9.4 2 -9 6 -4 9.6 4 9.6 9 6 9.4 2
+fala — Shhh! Agora é Pixinguinha.
+fala — Toda semana eu sento nesta mesma cadeira.
+fala Violonista: Pede um choro que a gente toca.
+
+lugar trabulsi
+elenco sentado torcedor/beber-sentado boemia/sentado-fala surfista/beber-sentado morador/sentado-fala roqueira/beber-sentado sambista/sentado-fala corredora/sentado turista/beber-sentado
+pessoa garcom/servir - 90 39 6.2
+pessoa garcom/andar/bandeja - 0 35 5.6 43 5.4 51.5 5.5
+pessoa surfista/andar/prancha:f0c84a - 0 -90 6 -60 6 -34 6
+pessoa corredora/correr - 0 -20 -6 90 -6
+pessoa senhora-lilas/andar/cachorro - 0 10 6 34 6
+pessoa torcedor/celular - 180 57.4 6.6
+pessoa surfista/conversa - 0 -89.8 5.5
+pessoa boemia/beber - 200 -89 6.4
+fala Garçom: Mais uma gelada? Sai já.
+fala — O prédio entortou, mas a cerveja continua reta.
+fala — Hoje tem jogo na Vila. Fica aí que a gente assiste.
+
+lugar praca-palmares
+pessoa skatista-2/vigiar/skate - 200 -8 29.9
+pessoa skatista/conversa - 200 -10.4 29.6
+pessoa skatista-3/celular/skate - -120 18.2 18.6
+pessoa grafiteira/foto - 180 -3.8 23.4
+pessoa mestre/ler - 40 29 7
+pessoa funcionario/varrer - 30 26.5 21.5
+pessoa skatista/andar/skate - 0 9 32 -8 32.6 -17 31
+fala — Dropa sem medo. O medo é que derruba.
+fala Skatista: Essa piscina é funda, hein? Vai na manha.
+fala — Zumbi tá ali olhando. Não vai passar vergonha.
+
+lugar pinacoteca-benedicto-calixto
+elenco em_pe monitora/conversa visitante/foto senhor-polo/ler visitante/conversa
+elenco sentado senhora-azul/sentado-fala visitante/sentado
+pessoa pintor/pintar - 205 -3.2 16.4
+pessoa monitora/andar - 0 -11 20 -10.4 14.6 -5 14.6 -2.5 11.6 3.4 11.6
+pessoa funcionario/regar - 60 12.2 13.4
+fala Monitora: Bem-vindo ao casarão branco. A entrada é por ali.
+fala Pintor: Calixto pintava o porto. Eu ainda estou na escada.
+fala — Este jardim é o único silêncio da avenida.
+
+lugar vicente-de-carvalho
+pessoa poeta/declamar - 0 2.9 4.1
+pessoa turista/foto - 175 -1.7 6.0
+pessoa senhor-polo/ler - 200 3.9 2.9
+pessoa visitante/aplauso-de-pe - 215 5.6 5.9
+pessoa senhora-azul/aplauso-de-pe - 190 4.0 6.8
+pessoa corredora/correr - 0 -22 10.5 22 10.5
+pessoa corredora/alongar - 40 -5.4 5.2
+fala Poeta: "Mar, belo mar selvagem das nossas praias solitárias!"
+fala — Ele fica de costas pro mar que escreveu. Ironia, né?
+fala — Tira uma foto minha com o poeta?
+
+lugar arte-no-dique-espaco-marielle-franco
+elenco tambor batuqueiro/tambor/surdo:2f8f4a batuqueira/tambor/tambor:c8372d batuqueiro/tambor/tambor:e8b52c batuqueira/tambor/surdo:2f6fb0
+elenco em_pe batuqueira/samba professora/aplauso-de-pe batuqueiro/samba dancarina/danca morador/aplauso-de-pe
+fala — Aqui a maré é de tambor.
+fala Mestre de bateria: No meu apito! Um, dois, três...
+
+lugar burakos-bar
+elenco em_pe punk/conversa roqueira/conversa punk/rock grafiteira/conversa roqueira/rock skatista-3/conversa boemia/celular
+elenco caneca punk/beber/caneca:5a3418 roqueira/beber/caneca:e8b83a skatista/beber/caneca:5a3418 boemia/beber/caneca:e8b83a
+elenco sentado roqueira/beber-sentado punk/beber-sentado/caneca:5a3418
+fala — A banda começa às nove. Ou às onze.
+fala — Som no talo, vizinho no teto.
+
+lugar clube-do-choro
+show
+elenco violao violonista/violao
+elenco cavaquinho cavaquinista/cavaquinho
+elenco flauta flautista/flauta
+elenco pandeiro pandeirista/pandeiro
+elenco sentado senhor-polo/beber-sentado senhora-lilas/sentado sambista/sentado boemia/sentado-fala visitante/sentado
+elenco em_pe sambista/samba boemia/samba garcom/servir
+fala — Entra, a casa é do choro.
+
+lugar tenda-de-umbanda-pai-benedito-das-almas
+elenco em_pe filha-de-santo/incenso oga/tambor/tambor:f4f2ea filha-de-santo/danca oga/conversa
+elenco sentado filha-de-santo/sentado oga/sentado
+fala — Licença pra quem chega. Pode entrar.
+
+lugar infinity-brecho
+elenco em_pe roqueira/conversa visitante/celular grafiteira/vigiar
+fala — Peça única, igual você não acha.
+
+lugar lagoa-da-saudade
+elenco sentado senhora-azul/sentado-fala morador/sentado senhor-polo/sentado visitante/sentado
+elenco vara pescador-velho/sentado/vara
+elenco violao violonista/violao
+elenco cavaquinho cavaquinista/cavaquinho
+elenco pandeiro pandeirista/pandeiro
+fala — Tilápia aqui é esperta. Já leu o anzol.
+
+lugar praca-do-sesc-santos
+elenco em_pe sambista/conversa visitante/foto corredora/alongar
+fala — Hoje tem show de graça.
+
+lugar praca-olimpio-de-lima
+elenco em_pe senhor-polo/conversa senhora-lilas/andar corredora/alongar morador/celular
+elenco sentado senhor-polo/sentado-fala senhora-azul/sentado senhora-lilas/sentado-fala
+fala — Praça boa é praça com banco e fofoca.
+
+lugar posto-7-guarda-vidas
+elenco em_pe guarda-vidas/vigiar banhista/conversa guarda-vidas/conversa surfista/conversa/remo
+fala Guarda-vidas: Bandeira vermelha. Só até o joelho, hein?
+
+lugar posto-2-escola-radical
+elenco em_pe instrutor-surfe/conversa banhista/alongar surfista/conversa/prancha banhista/conversa/prancha:e0486a surfista/alongar banhista/conversa guarda-vidas/vigiar
+fala Instrutor: Rema, rema, e agora fica de pé!
+
+lugar ume-dos-andradas-l-bercario-maternal-jardim-e
+elenco em_pe professora/conversa porteiro/vigiar funcionario/varrer visitante/celular
+lugar e-e-prof-primo-ferreira
+elenco em_pe professora/conversa porteiro/vigiar funcionario/varrer skatista-2/celular
+lugar colegio-lamec
+elenco em_pe professora/conversa visitante/celular
+lugar umee-profa-maria-carmelita-proost-vilaca
+elenco em_pe professora/conversa porteiro/vigiar funcionario/varrer visitante/conversa
+lugar ume-doutor-porchat-assis
+elenco em_pe professora/conversa porteiro/vigiar funcionario/varrer visitante/celular
+lugar escola-estadual-canada
+elenco em_pe professora/conversa skatista-2/celular funcionario/varrer morador/conversa
+lugar ume-paulo-gomes-barbosa
+elenco em_pe porteiro/vigiar professora/conversa morador/conversa skatista-2/conversa skatista/conversa professora/ler visitante/celular funcionario/regar monitora/vigiar torcedor/alongar skatista-2/alongar corredora/alongar monitora/conversa
+fala Porteiro: Bom dia! Aqui a entrada é pelo reconhecimento facial.
+fala — A horta deu alface pra merenda da semana toda.
+lugar escola-municipal-lourdes-ortiz
+elenco em_pe professora/conversa porteiro/vigiar funcionario/varrer visitante/celular
+lugar aquario-municipal
+elenco em_pe turista/foto guia-do-aquario/conversa mochileiro/foto senhora-lilas/conversa visitante/celular senhor-polo/conversa turista/conversa funcionario/varrer
+fala — O leão-marinho já deu oi pra você?
+lugar gibiteca-marcel-rodrigues-paes
+elenco em_pe visitante/ler skatista-2/ler
+fala — Aqui tem gibi que nem eu lembrava que existia.
+lugar posto-3-surfe-adaptado
+elenco em_pe instrutor-surfe/conversa banhista/alongar surfista/conversa/prancha:2f6fb0
+fala Instrutor: O mar é de todo mundo. Aqui ninguém fica na areia.
+lugar escola-verde-canal-6
+elenco em_pe porteiro/vigiar monitora/conversa skatista-2/ler professora/conversa skatista/conversa funcionario/regar skatista-2/alongar skatista-3/alongar visitante/celular professora/conversa
+fala Porteiro: O portão fica aberto na hora da saída. Pode passar.
+fala — Do terraço dá pra ver o canal inteiro.
+lugar monumento-aos-andradas
+elenco em_pe turista/foto mochileiro/celular corredora/alongar senhor-polo/conversa visitante/celular
+fala — Os três irmãos Andrada lá em cima, e os pombos em volta.
+lugar expedicionarios-santistas
+elenco em_pe senhor-polo/ler corredora/alongar visitante/celular
+lugar complexo-hospitalar-dos-estivadores
+elenco em_pe porteiro/vigiar visitante/celular senhora-lilas/conversa morador/conversa funcionario/varrer visitante/conversa senhor-polo/ler
+fala Porteiro: Visita entra por aqui, com documento na mão.
+fala — Nasceu! Três quilos e duzentos!
+lugar upa-zona-leste
+elenco em_pe porteiro/vigiar visitante/celular senhora-lilas/conversa funcionario/ler senhor-polo/conversa morador/conversa funcionario/conversa funcionario/celular mochileiro/celular
+fala Porteiro: A classificação é por gravidade, viu? Já já chamam.
+fala — Cheguei às sete. Trouxe até lanche.
+lugar upa-central
+elenco em_pe porteiro/vigiar visitante/celular morador/conversa senhora-lilas/conversa funcionario/ler senhor-polo/celular mochileiro/conversa morador/conversa
+fala Porteiro: A rampa é por ali, a escada é por aqui.
+fala — Vim só acompanhar e já ganhei uma cadeira.
+lugar upa-zona-noroeste
+elenco em_pe porteiro/vigiar funcionario/ler morador/conversa senhora-lilas/conversa visitante/celular mochileiro/celular
+fala Porteiro: Ambulância chegando! Deixa a entrada livre, por favor.
+fala — Aqui na Zona Noroeste todo mundo se conhece na fila.
+lugar policlinica-ponta-da-praia
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa visitante/celular morador/celular funcionario/ler
+fala — Vim tomar a vacina. Nem doeu!
+fala — A agenda abre cedo, tem que vir com o cartão do SUS.
+lugar policlinica-embare
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa visitante/celular morador/celular funcionario/ler
+fala — A policlínica fica dentro da praça, na sombra das árvores.
+fala — Vim buscar meu remédio, hoje abre a farmácia à tarde.
+lugar policlinica-conselheiro-nebias
+elenco em_pe visitante/celular porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa morador/celular
+fala — Aqui era outro prédio, este é novinho.
+fala — A vaga da frente é para quem vem à consulta.
+lugar policlinica-gonzaga
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa funcionario/ler visitante/celular
+fala — A rampa ajuda muito, a escada era um sufoco.
+fala — Depois da vacina vou dar uma volta na praia.
+lugar policlinica-vila-mathias
+elenco em_pe porteiro/vigiar visitante/celular senhora-lilas/conversa senhor-polo/conversa morador/celular
+fala — Pega a senha ali na entrada.
+fala — Vim marcar o dentista.
+lugar policlinica-monte-serrat
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa funcionario/ler visitante/celular morador/celular
+fala — Desço o morro a pé e subo de bondinho.
+fala — Esse prédio de pedra é antigo, já viu muita coisa.
+lugar policlinica-nova-cintra
+elenco em_pe porteiro/vigiar visitante/celular senhora-lilas/conversa senhor-polo/conversa morador/celular
+fala — Aqui em cima é mais fresco do que lá embaixo.
+fala — De noite funciona o pronto atendimento.
+lugar policlinica-jabaquara
+elenco em_pe porteiro/vigiar visitante/celular funcionario/ler senhora-lilas/conversa senhor-polo/conversa morador/celular
+fala — Contei: são onze degraus até a porta.
+fala — Os estudantes da faculdade atendem aqui também.
+lugar instituto-da-mulher-e-gestante
+elenco em_pe visitante/celular porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa
+fala — Vim acompanhar minha filha no pré-natal.
+fala — A policlínica é logo ali do lado.
+lugar policlinica-estuario
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa visitante/celular morador/celular
+fala — Ficou bonita com essa pastilha verde.
+fala — O terraço lá em cima pega um vento bom.
+lugar policlinica-sao-bento
+elenco em_pe porteiro/vigiar visitante/celular morador/celular senhora-lilas/conversa senhor-polo/conversa
+fala — Subir a Rua das Pedras já vale pelo exercício.
+fala — Hoje a fila está pequena.
+lugar ambesp-nelson-teixeira
+elenco em_pe porteiro/vigiar senhora-lilas/conversa senhor-polo/conversa visitante/celular morador/celular funcionario/ler
+fala — Consulta com especialista é aqui, a policlínica que encaminha.
+fala — Subo pela rampa, a escada fica para os novinhos.
+lugar equoterapia
+pessoa condutor/andar/cavaleiro:7a3f22 - 0 -11 -6.5 -4 -7.4 4 -7.4 5.6 -3.5 10.6 -1 11 3.6 4 4.6 -4 4 -11 3.4 -12 -2
+pessoa terapeuta/andar/cavaleiro:e6e2da - 0 4 .6 -3 1 -8.6 0 -8 -3.4 -1 -4 3.4 -2.6
+pessoa condutor/conversa/cavalo:5a2c1c - 90 15.6 12.4
+pessoa terapeuta/andar - 0 1.4 -11.4 -1.6 -11.6 -6 -11.8
+pessoa senhora-lilas/celular - 180 -.6 -12.6
+pessoa visitante/conversa - 200 5.6 -12.4
+pessoa senhor-polo/conversa - 60 6.6 -12.9
+pessoa terapeuta/vigiar 1.0 90 17.4 6.6
+pessoa funcionario/varrer - 270 -16.5 18.4
+pessoa cao//cavalo:e8e5de 0 270 -18.35 -11.6
+pessoa cao//cavalo:7a3f22 0 270 -18.35 -4.2
+pessoa cao//cavalo:dcd8cf 0 270 -18.35 3.2
+pessoa cao//cavalo:3a241b 0 270 -18.35 10.6
+fala — O nome dele é Paraíso. Pode fazer carinho, devagar.
+fala — Cada volta no picadeiro é uma sessão de fisioterapia.
+fala — Meu filho deu os primeiros passos depois que começou a montar.
+lugar codevida
+pessoa veterinaria/andar/cachorro - 0 -8 7 4 8.5 16 9 28 10
+pessoa veterinaria/conversa - 200 -9.4 -2.6
+pessoa senhora-lilas/conversa/cachorro - 20 -9.8 -4.2
+pessoa morador/celular - 90 -12 1
+pessoa funcionario/varrer - 0 7 5
+pessoa funcionario/regar - 180 14 6.6
+pessoa cao - 200 10.5 4.6
+pessoa cao - 160 21.6 4.7
+pessoa cao - 40 3 9
+pessoa cao - 90 30 8
+fala — Adotar é de graça. Só precisa de um lar e de carinho.
+fala — Esse caramelo aqui está esperando uma família.
+fala — A castração é com hora marcada, no ônibus ou na clínica.

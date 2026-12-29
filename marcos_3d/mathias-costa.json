@@ -1,0 +1,122 @@
+{
+ "slug_asset": "mathias-costa",
+ "titulo": "Mathias Costa, fundador da Vila Mathias",
+ "centro": [
+  976.0,
+  1383.0
+ ],
+ "giro_graus": -32.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.6,
+   2.6
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": -0.9,
+   "y": -2.2,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 0.0,
+   "y": -2.2,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 0.9,
+   "y": -2.2,
+   "r": 0.12
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 0.9,
+   "w": 0.74
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -1.5,
+   "l": 7.2,
+   "w": 0.16
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.32,
+    0.365
+   ],
+   "b": [
+    0.32,
+    0.365
+   ],
+   "z0": 1.22,
+   "z1": 1.66,
+   "tex": "nm_mathias",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "mathias_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "mathias_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "mathias_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "slug_asset": "cristovao-colombo",
+ "titulo": "Monumento a Cristóvão Colombo (orla da Pompeia)",
+ "centro": [
+  -9.5,
+  4186.5
+ ],
+ "giro_graus": 184,
+ "raio_visivel": 560,
+ "raio_colisao": 12,
+ "distancia_lod": 120,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   9
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   8
+  ],
+  "park_local": [
+   3,
+   36
+  ],
+  "foto_frente_local": [
+   1,
+   15
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   11,
+   11
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 5.0,
+   "w": 4.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "colombo_conjunto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": -7.9,
+   "y": -2.6,
+   "z": 0.02,
+   "giro": 0,
+   "escala": 0.75,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": -7.9,
+   "y": -0.4,
+   "z": 0.02,
+   "giro": 60,
+   "escala": 0.75,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": -7.9,
+   "y": 1.9,
+   "z": 0.02,
+   "giro": 120,
+   "escala": 0.75,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": 7.9,
+   "y": -2.6,
+   "z": 0.02,
+   "giro": 0,
+   "escala": 0.75,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": 7.9,
+   "y": -0.4,
+   "z": 0.02,
+   "giro": 60,
+   "escala": 0.75,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "arbusto",
+   "x": 7.9,
+   "y": 1.9,
+   "z": 0.02,
+   "giro": 120,
+   "escala": 0.75,
+   "somente_perto": true
+  }
+ ]
+}

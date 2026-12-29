@@ -1,0 +1,26 @@
+{
+  "id_cartografia": "218",
+  "slug_asset": "outeiro-de-santa-catarina",
+  "titulo": "Outeiro de Santa Catarina",
+  "centro": [1813.24, 259.40],
+  "giro_graus": 181.4,
+  "raio_visivel": 480,
+  "raio_colisao": 24,
+  "distancia_lod": 150,
+  "excluir_pontos": [[1813.24, 259.40]],
+  "sem_arvores": [[0, 10, 8]],
+  "spawn": {
+    "pos_local": [0, 13.5],
+    "park_local": [-8.0, 14.0],
+    "foto_frente_local": [0, 18.0],
+    "foto_frente_altura": 7.5,
+    "foto_iso_local": [15.5, 17.5],
+    "foto_iso_altura": 16.5
+  },
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 0, "l": 15.6, "w": 13.8}
+  ],
+  "pecas": [
+    {"tipo": "outeiro_santa_catarina"}
+  ]
+}

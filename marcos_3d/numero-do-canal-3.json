@@ -1,0 +1,83 @@
+{
+ "slug_asset": "numero-do-canal-3",
+ "titulo": "Número do canal 3",
+ "centro": [
+  1123.48,
+  4437.75
+ ],
+ "giro_graus": 196.8,
+ "raio_visivel": 170,
+ "raio_colisao": 3,
+ "distancia_lod": 60,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   1.6
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.4,
+   2.6
+  ],
+  "park_local": [
+   0,
+   9
+  ],
+  "foto_frente_local": [
+   -1.2,
+   3.4
+  ],
+  "foto_frente_altura": 1.5,
+  "foto_iso_local": [
+   4,
+   6
+  ],
+  "foto_iso_altura": 3.5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.1,
+   "w": 0.34
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "canal27_3_face",
+   "x": 0,
+   "y": 0.17,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_canal_3",
+   "escala_uv": 1.5,
+   "luz": 1.0
+  },
+  {
+   "tipo": "malha",
+   "arq": "canal27_3_face",
+   "x": 0,
+   "y": -0.17,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_canal_3",
+   "escala_uv": 1.5,
+   "luz": 0.88
+  },
+  {
+   "tipo": "malha",
+   "arq": "canal27_3_lado",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

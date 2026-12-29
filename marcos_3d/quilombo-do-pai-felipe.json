@@ -1,0 +1,328 @@
+{
+ "slug_asset": "quilombo-do-pai-felipe",
+ "id_cartografia": "111",
+ "titulo": "Quilombo do Pai Felipe",
+ "centro": [
+  842.0,
+  1213.0
+ ],
+ "giro_graus": 0.0,
+ "raio_visivel": 360,
+ "raio_colisao": 26,
+ "distancia_lod": 90,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   -2,
+   5,
+   9
+  ],
+  [
+   16,
+   9,
+   11
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0.3,
+   11
+  ],
+  "park_local": [
+   2,
+   21
+  ],
+  "foto_frente_local": [
+   0,
+   9
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   12,
+   20
+  ],
+  "foto_iso_altura": 8
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 7.2,
+   "y": -0.6,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 8.8,
+   "y": -1.0,
+   "r": 1.04
+  },
+  {
+   "tipo": "circ",
+   "x": 7.0,
+   "y": -3.4,
+   "r": 0.72
+  },
+  {
+   "tipo": "circ",
+   "x": 10.6,
+   "y": 0.2,
+   "r": 0.88
+  },
+  {
+   "tipo": "circ",
+   "x": 3.2,
+   "y": -3.0,
+   "r": 0.56
+  },
+  {
+   "tipo": "circ",
+   "x": -8.2,
+   "y": 0.6,
+   "r": 0.88
+  },
+  {
+   "tipo": "circ",
+   "x": -9.4,
+   "y": -1.6,
+   "r": 1.12
+  },
+  {
+   "tipo": "ret",
+   "x": -7.7,
+   "y": 7.6,
+   "l": 2.6,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": -5.1,
+   "y": 7.6,
+   "l": 2.6,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": -2.5,
+   "y": 7.6,
+   "l": 2.6,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": 3.2,
+   "y": 7.6,
+   "l": 2.6,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": 5.8,
+   "y": 7.6,
+   "l": 2.6,
+   "w": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -9,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -6.4,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -3.8,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -1.2,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 1.9,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 4.5,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 7.1,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "ret",
+   "x": 17.6,
+   "y": 5.1,
+   "l": 16.0,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": 25.5,
+   "y": 9.9,
+   "l": 0.6,
+   "w": 9.4
+  },
+  {
+   "tipo": "circ",
+   "x": 9.8,
+   "y": 14.4,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 15.0,
+   "y": 14.4,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 20.2,
+   "y": 14.4,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 25.2,
+   "y": 14.4,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 8.6,
+   "y": 4.6,
+   "r": 0.35
+  },
+  {
+   "tipo": "ret",
+   "x": -1.8,
+   "y": 0.25,
+   "l": 10.2,
+   "w": 2.1
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "quilombo_aduelas162",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_aduelas132",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_muro",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "pedra_bruta",
+   "escala_uv": 2.2,
+   "luz": 1.15
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_vaos",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "quilombo_tijolo",
+   "escala_uv": 1.5,
+   "luz": 1.1
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    6.26,
+    0.905
+   ],
+   "b": [
+    8.14,
+    0.905
+   ],
+   "z0": 2.505,
+   "z1": 3.335,
+   "tex": "quilombo_placa",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_entorno",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_marco",
+   "x": -5.74,
+   "y": 4.66,
+   "z": -0.325,
+   "giro": 0,
+   "escala": 1,
+   "tex": "quilombo_marco",
+   "escala_uv": -1.08
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_patio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "paralelepipedo",
+   "escala_uv": -3.2
+  },
+  {
+   "tipo": "malha",
+   "arq": "quilombo_patio_muros",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "palmeira",
+   "x": 8.6,
+   "y": 4.6,
+   "z": -1.234,
+   "giro": 40,
+   "escala": 1.15
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "slug_asset": "joao-otavio-dos-santos",
+ "titulo": "Monumento a João Otávio dos Santos (em frente ao Escolástica Rosa)",
+ "centro": [
+  2911,
+  5640
+ ],
+ "giro_graus": 226,
+ "raio_visivel": 340,
+ "raio_colisao": 5,
+ "distancia_lod": 70,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   5.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5.6
+  ],
+  "park_local": [
+   3,
+   34
+  ],
+  "foto_frente_local": [
+   1,
+   7
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   5,
+   5
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.9,
+   "w": 1.9
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "joao_otavio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "slug_asset": "samuel-leao-de-moura",
+ "titulo": "Samuel Augusto Leão de Moura (Praça Rotary)",
+ "centro": [
+  872.0,
+  4167.0
+ ],
+ "giro_graus": 270.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.6,
+   3.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1,
+   6
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.05,
+   "l": 5.8,
+   "w": 0.5
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.17,
+    0.21
+   ],
+   "b": [
+    0.17,
+    0.21
+   ],
+   "z0": 0.35,
+   "z1": 0.85,
+   "tex": "nm_samuel",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.45,
+    0.21
+   ],
+   "b": [
+    -1.95,
+    0.21
+   ],
+   "z0": 0.42,
+   "z1": 0.92,
+   "tex": "nm_samuel_a",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -1.55,
+    0.21
+   ],
+   "b": [
+    -0.95,
+    0.21
+   ],
+   "z0": 0.45,
+   "z1": 0.9,
+   "tex": "nm_samuel_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    1.75,
+    0.21
+   ],
+   "b": [
+    2.55,
+    0.21
+   ],
+   "z0": 0.38,
+   "z1": 0.95,
+   "tex": "nm_samuel_c",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "samuel_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "samuel_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "samuel_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

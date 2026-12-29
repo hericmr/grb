@@ -1,0 +1,114 @@
+{
+ "slug_asset": "allan-kardec",
+ "titulo": "Allan Kardec",
+ "centro": [
+  3480.6,
+  6000.0
+ ],
+ "giro_graus": 150.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.4,
+   3.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   7.5
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.325,
+   "l": 1.3,
+   "w": 1.25
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.48,
+    0.21
+   ],
+   "b": [
+    0.48,
+    0.21
+   ],
+   "z0": 2.45,
+   "z1": 2.8,
+   "tex": "nm_kardec",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.52,
+    -0.21
+   ],
+   "b": [
+    -0.52,
+    -0.21
+   ],
+   "z0": 1.9,
+   "z1": 3.5,
+   "tex": "nm_kardec_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "kardec_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "kardec_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "kardec_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

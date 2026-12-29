@@ -1,0 +1,88 @@
+{
+ "slug_asset": "relogio-de-sol",
+ "titulo": "Relógio de sol (orla do Boqueirão)",
+ "centro": [
+  1374.5,
+  4540.5
+ ],
+ "giro_graus": 0,
+ "raio_visivel": 260,
+ "raio_colisao": 5,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   6.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5
+  ],
+  "park_local": [
+   8,
+   -34
+  ],
+  "foto_frente_local": [
+   0,
+   6
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   5,
+   5
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0.0,
+   "y": 3.4,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 0.0,
+   "y": -3.4,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 3.4,
+   "y": 0.0,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -3.4,
+   "y": 0.0,
+   "r": 0.3
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "relogio_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "orla_relogio",
+   "escala_uv": -6.6
+  },
+  {
+   "tipo": "malha",
+   "arq": "relogio_pecas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

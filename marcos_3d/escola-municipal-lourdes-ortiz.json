@@ -1,0 +1,307 @@
+{
+ "slug_asset": "escola-municipal-lourdes-ortiz",
+ "id_cartografia": "39",
+ "titulo": "Escola Lourdes Ortiz",
+ "centro": [
+  3550.0,
+  5374.4
+ ],
+ "giro_graus": -40.7,
+ "raio_visivel": 380,
+ "raio_colisao": 28,
+ "distancia_lod": 100,
+ "excluir_pontos": [
+  [
+   3550.0,
+   5374.4
+  ]
+ ],
+ "sem_arvores": [],
+ "pisos": [
+  {
+   "borda": [
+    [
+     -14.6,
+     -8.6
+    ],
+    [
+     14.6,
+     -8.6
+    ],
+    [
+     14.6,
+     18.2
+    ],
+    [
+     -14.6,
+     18.2
+    ]
+   ],
+   "z": 0.05
+  }
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   19.6
+  ],
+  "park_local": [
+   0,
+   24
+  ],
+  "foto_frente_local": [
+   0,
+   26
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   -24,
+   34
+  ],
+  "foto_iso_altura": 20
+ },
+ "gente": [
+  {
+   "x": 0.6,
+   "y": 13.5,
+   "z": 0.05,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#d9b48a",
+   "calca": "#3a3a3e",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": -0.5,
+   "y": 14.4,
+   "z": 0.05,
+   "giro": 160,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#c8553a",
+   "calca": "#7a6a55",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": -5.4,
+   "y": 19.4,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#d9b48a",
+   "calca": "#3a3a3e",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": 6.0,
+   "y": 19.5,
+   "z": 0,
+   "giro": 270,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f1ec",
+   "calca": "#3a3a3e",
+   "pele": "#5a3524"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 24.4,
+   "w": 15.4
+  },
+  {
+   "tipo": "circ",
+   "x": -2.6,
+   "y": 9.15,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -1.35,
+   "y": 9.15,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 1.35,
+   "y": 9.15,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 2.6,
+   "y": 9.15,
+   "r": 0.3
+  },
+  {
+   "tipo": "ret",
+   "x": -12.1,
+   "y": 18.0,
+   "l": 5.0,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": -5.65,
+   "y": 18.0,
+   "l": 6.7,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": 5.15,
+   "y": 18.0,
+   "l": 5.7,
+   "w": 0.4
+  },
+  {
+   "tipo": "ret",
+   "x": 11.6,
+   "y": 18.0,
+   "l": 6.0,
+   "w": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -14.6,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": -9.3,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": -2.0,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": 2.0,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": 8.3,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": 14.6,
+   "y": 18.0,
+   "r": 0.36
+  },
+  {
+   "tipo": "ret",
+   "x": -14.6,
+   "y": 4.7,
+   "l": 0.2,
+   "w": 26.8
+  },
+  {
+   "tipo": "ret",
+   "x": 14.6,
+   "y": 4.7,
+   "l": 0.2,
+   "w": 26.8
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -8.6,
+   "l": 29.4,
+   "w": 0.2
+  },
+  {
+   "tipo": "circ",
+   "x": -3.4,
+   "y": 10.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": 3.4,
+   "y": 10.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -3.4,
+   "y": 12.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": 3.4,
+   "y": 12.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -11.5,
+   "y": 13.6,
+   "r": 0.35
+  },
+  {
+   "tipo": "circ",
+   "x": 11.6,
+   "y": 13.4,
+   "r": 0.35
+  },
+  {
+   "tipo": "circ",
+   "x": 7.2,
+   "y": 14.4,
+   "r": 0.35
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -2.7,
+    9.5
+   ],
+   "b": [
+    2.7,
+    9.5
+   ],
+   "z0": 3.35,
+   "z1": 4.7,
+   "tex": "lourdes_nome",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "malha",
+   "arq": "lourdes_escola",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "lourdes_mato",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

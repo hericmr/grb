@@ -1,0 +1,87 @@
+{
+ "slug_asset": "maria-jose-aranha-de-rezende",
+ "titulo": "Maria José Aranha de Rezende",
+ "centro": [
+  1331.5,
+  4539.5
+ ],
+ "giro_graus": 202.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.4,
+   2.0
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.24,
+   "w": 1.1
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.24,
+    0.395
+   ],
+   "b": [
+    0.24,
+    0.395
+   ],
+   "z0": 1.22,
+   "z1": 1.82,
+   "tex": "nm_mjose",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "mjose_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "mjose_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

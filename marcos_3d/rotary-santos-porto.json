@@ -1,0 +1,60 @@
+{
+ "slug_asset": "rotary-santos-porto",
+ "titulo": "Marco do Rotary Club Santos-Porto",
+ "centro": [
+  4624.0,
+  6171.0
+ ],
+ "giro_graus": 25.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.6,
+   4.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.075,
+   "y": 0.0,
+   "l": 3.95,
+   "w": 0.5
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "rporto_concreto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

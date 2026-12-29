@@ -1,0 +1,77 @@
+{
+ "slug_asset": "rotary-ponta-da-praia",
+ "titulo": "Marco do Rotary Club Santos-Ponta da Praia",
+ "centro": [
+  3288.0,
+  6343.5
+ ],
+ "giro_graus": 270.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.6,
+   4.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.9,
+   "w": 1.5
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.3,
+    0.67
+   ],
+   "b": [
+    0.3,
+    0.67
+   ],
+   "z0": 0.38,
+   "z1": 0.98,
+   "tex": "nm_rponta",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "malha",
+   "arq": "rponta_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

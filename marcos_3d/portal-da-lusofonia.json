@@ -1,0 +1,73 @@
+{
+ "slug_asset": "portal-da-lusofonia",
+ "titulo": "Portal da Lusofonia",
+ "centro": [
+  2074.0,
+  4587.5
+ ],
+ "giro_graus": 35.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   3.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   7.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -1.65,
+   "y": 0.0,
+   "l": 1.4,
+   "w": 0.9
+  },
+  {
+   "tipo": "ret",
+   "x": 1.65,
+   "y": 0.0,
+   "l": 1.4,
+   "w": 0.9
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0.1,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "lusofonia_aluminio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

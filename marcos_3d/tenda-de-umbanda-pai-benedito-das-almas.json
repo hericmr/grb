@@ -1,0 +1,271 @@
+{
+ "slug_asset": "tenda-de-umbanda-pai-benedito-das-almas",
+ "id_cartografia": "76",
+ "titulo": "Tenda de Umbanda Pai Benedito das Almas",
+ "centro": [
+  -117.54,
+  2604.78
+ ],
+ "giro_graus": 347.1,
+ "raio_visivel": 380,
+ "raio_colisao": 16,
+ "distancia_lod": 80,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   -5,
+   9
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   1.4
+  ],
+  "park_local": [
+   -6,
+   4
+  ],
+  "foto_frente_local": [
+   0,
+   7
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   12,
+   16
+  ],
+  "foto_iso_altura": 10
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -7.6,
+   "l": 12.4,
+   "w": 8.8
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.35,
+   "l": 12.4,
+   "w": 0.3
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -6.2,
+    -3.18
+   ],
+   "b": [
+    6.2,
+    -3.18
+   ],
+   "z0": 3.5,
+   "z1": 6.5,
+   "tex": "pastilha_branca",
+   "u1": 6,
+   "v0": 1.5
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.2,
+    -3.18
+   ],
+   "b": [
+    6.2,
+    -3.18
+   ],
+   "z0": 6.5,
+   "z1": 9.5,
+   "tex": "pastilha_branca",
+   "u1": 6,
+   "v0": 1.5
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.2,
+    -3.18
+   ],
+   "b": [
+    6.2,
+    -3.18
+   ],
+   "z0": 9.5,
+   "z1": 12.5,
+   "tex": "pastilha_branca",
+   "u1": 6,
+   "v0": 1.5
+  },
+  {
+   "tipo": "malha",
+   "arq": "tenda_casa",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "tenda_sacadas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "pastilha_marrom",
+   "escala_uv": 1.6
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.2,
+    -0.238
+   ],
+   "b": [
+    -2.7,
+    -0.238
+   ],
+   "z0": 0.0,
+   "z1": 3.4,
+   "tex": "tijolinho_branco",
+   "u1": 1.6,
+   "v0": 1.7
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    2.7,
+    -0.238
+   ],
+   "b": [
+    6.2,
+    -0.238
+   ],
+   "z0": 0.0,
+   "z1": 3.4,
+   "tex": "tijolinho_branco",
+   "u1": 1.6,
+   "v0": 1.7
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.7,
+    -0.238
+   ],
+   "b": [
+    2.7,
+    -0.238
+   ],
+   "z0": 2.75,
+   "z1": 3.4,
+   "tex": "tijolinho_branco",
+   "u1": 2.6,
+   "v0": 0.33
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.3,
+    -0.275
+   ],
+   "b": [
+    1.2,
+    -0.275
+   ],
+   "z0": 2.0,
+   "z1": 2.45,
+   "tex": "tenda_numero",
+   "u1": 1.0,
+   "v0": 1.0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.6,
+    -0.15
+   ],
+   "b": [
+    2.4,
+    -0.15
+   ],
+   "z0": 3.55,
+   "z1": 6.35,
+   "tex": "tenda_faixa",
+   "u1": 1.0,
+   "v0": 1.0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    2.4,
+    -0.17
+   ],
+   "b": [
+    -2.6,
+    -0.17
+   ],
+   "z0": 3.55,
+   "z1": 6.35,
+   "tex": "tenda_faixa",
+   "u1": 1.0,
+   "v0": 1.0
+  },
+  {
+   "tipo": "ramo",
+   "a": [
+    -2.6,
+    -0.19,
+    3.4
+   ],
+   "b": [
+    -2.6,
+    -0.19,
+    6.5
+   ],
+   "r0": 0.035,
+   "cor": "#8d9296",
+   "lados": 6
+  },
+  {
+   "tipo": "ramo",
+   "a": [
+    2.4,
+    -0.19,
+    3.4
+   ],
+   "b": [
+    2.4,
+    -0.19,
+    6.5
+   ],
+   "r0": 0.035,
+   "cor": "#8d9296",
+   "lados": 6
+  },
+  {
+   "tipo": "ramo",
+   "a": [
+    -2.6,
+    -0.19,
+    6.4
+   ],
+   "b": [
+    2.4,
+    -0.19,
+    6.4
+   ],
+   "r0": 0.02,
+   "cor": "#8d9296",
+   "lados": 6
+  }
+ ]
+}

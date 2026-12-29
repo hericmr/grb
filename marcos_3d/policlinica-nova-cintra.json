@@ -1,0 +1,341 @@
+{
+ "slug_asset": "policlinica-nova-cintra",
+ "id_cartografia": "299",
+ "titulo": "Policlínica Nova Cintra",
+ "centro": [
+  -1167.5,
+  1339.0
+ ],
+ "giro_graus": 70.7,
+ "raio_visivel": 420,
+ "raio_colisao": 50,
+ "distancia_lod": 100,
+ "excluir_pontos": [
+  [
+   -1160.5,
+   1336.2
+  ]
+ ],
+ "sem_arvores": [],
+ "pisos": [
+  {
+   "borda": [
+    [
+     -5.9,
+     -1.0
+    ],
+    [
+     6.4,
+     -1.0
+    ],
+    [
+     6.4,
+     1.3
+    ],
+    [
+     -5.9,
+     1.3
+    ]
+   ],
+   "z": 0.55
+  }
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   4.4
+  ],
+  "park_local": [
+   0,
+   8
+  ],
+  "foto_frente_local": [
+   -9,
+   9
+  ],
+  "foto_frente_altura": 2.0,
+  "foto_iso_local": [
+   -16,
+   26
+  ],
+  "foto_iso_altura": 13
+ },
+ "gente": [
+  {
+   "x": 2.6,
+   "y": 0.3,
+   "z": 0.55,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2c3f6a",
+   "calca": "#5a5f6a",
+   "pele": "#5a3524"
+  },
+  {
+   "x": -0.7,
+   "y": 3.9,
+   "z": 0,
+   "giro": 180,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#3a3a3e",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -7.4,
+   "y": 1.9,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#7a6a55",
+   "pele": "#5a3524"
+  },
+  {
+   "x": -6.5,
+   "y": 1.9,
+   "z": 0,
+   "giro": 270,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#22262c",
+   "pele": "#a46a45"
+  },
+  {
+   "x": 6.6,
+   "y": 4.5,
+   "z": -3,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#5a5f6a",
+   "pele": "#5a3524"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -7.85,
+   "l": 21.2,
+   "w": 13.5
+  },
+  {
+   "tipo": "ret",
+   "x": -8.25,
+   "y": -0.55,
+   "l": 4.7,
+   "w": 1.1
+  },
+  {
+   "tipo": "ret",
+   "x": 8.5,
+   "y": -0.55,
+   "l": 4.2,
+   "w": 1.1
+  },
+  {
+   "tipo": "ret",
+   "x": 5.95,
+   "y": 1.24,
+   "l": 7.9,
+   "w": 0.12
+  },
+  {
+   "tipo": "ret",
+   "x": -3.95,
+   "y": 1.24,
+   "l": 3.9,
+   "w": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": -11.5,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -4.4,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -2.8,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 2.91,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 4.73,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 6.55,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 8.37,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 10.19,
+   "y": 3.2,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -8.55,
+   "y": 2.9,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -6.45,
+   "y": 2.9,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 3.05,
+   "y": 3.5,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 4.75,
+   "y": 3.5,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 4,
+   "y": 4.6,
+   "r": 0.1
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -10.6,
+    0
+   ],
+   "b": [
+    -5.9,
+    0
+   ],
+   "z0": -0.7,
+   "z1": 4.5,
+   "tex": "poli_chumbo",
+   "u1": 2.35,
+   "v0": 2.6,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    6.4,
+    0
+   ],
+   "b": [
+    10.6,
+    0
+   ],
+   "z0": -0.7,
+   "z1": 4.5,
+   "tex": "poli_chumbo",
+   "u1": 2.1,
+   "v0": 2.6,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    10.6,
+    0
+   ],
+   "b": [
+    10.6,
+    -14.6
+   ],
+   "z0": -0.7,
+   "z1": 4.5,
+   "tex": "poli_chumbo",
+   "u1": 7.3,
+   "v0": 2.6,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -5.9,
+    0
+   ],
+   "b": [
+    6.4,
+    0
+   ],
+   "z0": 3.55,
+   "z1": 4.5,
+   "tex": "poli_chumbo",
+   "u1": 6.1,
+   "v0": 0.48,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -1.9,
+    -2.4
+   ],
+   "b": [
+    2.1,
+    -2.4
+   ],
+   "z0": 5.95,
+   "z1": 7.12,
+   "tex": "poli_novacintra",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.14
+  },
+  {
+   "tipo": "malha",
+   "arq": "policintra_predio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "policintra_detalhes",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

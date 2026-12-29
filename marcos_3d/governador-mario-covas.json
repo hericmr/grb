@@ -1,0 +1,104 @@
+{
+ "slug_asset": "governador-mario-covas",
+ "titulo": "Governador Mário Covas",
+ "centro": [
+  4624.0,
+  6126.0
+ ],
+ "giro_graus": 0.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.4,
+   -1.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 2.4,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.2,
+   "l": 1.2,
+   "w": 1.0
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.54,
+    0.26
+   ],
+   "b": [
+    0.54,
+    0.26
+   ],
+   "z0": 3.74,
+   "z1": 3.86,
+   "tex": "nm_covas_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.29,
+    0.08
+   ],
+   "b": [
+    0.29,
+    0.08
+   ],
+   "z0": 2.12,
+   "z1": 2.93,
+   "tex": "nm_covas",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "malha",
+   "arq": "covas_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "covas_concreto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

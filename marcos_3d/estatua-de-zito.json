@@ -1,0 +1,21 @@
+{
+  "id_cartografia": "79",
+  "slug_asset": "estatua-de-zito",
+  "titulo": "Estátua de Zito",
+  "centro": [127.15, 2148.58],
+  "giro_graus": 137,
+  "raio_visivel": 500,
+  "raio_colisao": 60,
+  "distancia_lod": 135,
+  "excluir_pontos": [],
+  "spawn": {"pos_local": [0, 5], "park_local": [-5, 7], "foto_frente_local": [0, 4.6], "foto_frente_altura": 2, "foto_iso_local": [4, 5], "foto_iso_altura": 3.6},
+  "colisao": [
+    {"tipo": "circ", "x": 0, "y": 0, "r": 1.16}
+  ],
+  "pecas": [
+    {"tipo": "cilindro", "x": 0, "y": 0, "z0": 0, "z1": 0.1, "r0": 1.16, "r1": 1.16, "lados": 36, "cor": "#4e5157"},
+    {"tipo": "cilindro", "x": 0, "y": 0, "z0": 0.1, "z1": 1.84, "r0": 0.92, "r1": 0.92, "lados": 36, "cor": "#232630"},
+    {"tipo": "painel_curvo", "tex": "placa_zito", "x": 0, "y": 0, "r": 0.928, "z0": 0.31, "z1": 1.74, "ang0": 127, "ang1": 53, "segs": 20},
+    {"tipo": "zito"}
+  ]
+}

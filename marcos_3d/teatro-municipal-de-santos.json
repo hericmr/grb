@@ -1,0 +1,26 @@
+{
+  "id_cartografia": "244",
+  "slug_asset": "teatro-municipal-de-santos",
+  "titulo": "Teatro Municipal de Santos",
+  "centro": [732.0, 1521.0],
+  "giro_graus": -34.2,
+  "raio_visivel": 600,
+  "raio_colisao": 55,
+  "distancia_lod": 190,
+  "excluir_pontos": [[722.96, 1524.55], [769.16, 1459.60]],
+  "sem_arvores": [[0, 20, 14]],
+  "spawn": {
+    "pos_local": [0, 27.5],
+    "park_local": [-14.0, 27.5],
+    "foto_frente_local": [-2.0, 39.0],
+    "foto_frente_altura": 8.5,
+    "foto_iso_local": [-36.0, 36.0],
+    "foto_iso_altura": 24.0
+  },
+  "colisao": [
+    {"tipo": "ret", "x": -1.5, "y": -4.0, "l": 52.0, "w": 31.0}
+  ],
+  "pecas": [
+    {"tipo": "teatro_municipal"}
+  ]
+}

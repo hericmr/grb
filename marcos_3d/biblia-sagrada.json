@@ -1,0 +1,172 @@
+{
+ "slug_asset": "biblia-sagrada",
+ "titulo": "Bíblia Sagrada (Praça da Bíblia)",
+ "centro": [
+  -6.0,
+  2113.0
+ ],
+ "giro_graus": 147.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.6,
+   3.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1,
+   6
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 1.1
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "biblia_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_paralelepipedo",
+   "escala_uv": -1.0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.173,
+    0.1
+   ],
+   "b": [
+    0.0,
+    0.6
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_0",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.52,
+    -0.3
+   ],
+   "b": [
+    -0.173,
+    0.1
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_0",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.0,
+    -0.2
+   ],
+   "b": [
+    -0.52,
+    -0.3
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_1",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.52,
+    -0.3
+   ],
+   "b": [
+    -0.0,
+    -0.2
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_1",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.173,
+    0.1
+   ],
+   "b": [
+    0.52,
+    -0.3
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_2",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.0,
+    0.6
+   ],
+   "b": [
+    0.173,
+    0.1
+   ],
+   "z0": 2.5,
+   "z1": 3.4,
+   "tex": "nm_biblia_2",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "biblia_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

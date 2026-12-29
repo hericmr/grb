@@ -1,0 +1,87 @@
+{
+ "slug_asset": "recanto-seiki-miyashiro",
+ "titulo": "Recanto Seiki Miyashiro",
+ "centro": [
+  226.0,
+  1922.0
+ ],
+ "giro_graus": 147.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.0,
+   2.0
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -0.8,
+   4.2
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   4,
+   5
+  ],
+  "foto_iso_altura": 3.5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 0.9,
+   "w": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.34,
+    0.28
+   ],
+   "b": [
+    0.34,
+    0.28
+   ],
+   "z0": 0.22,
+   "z1": 0.62,
+   "tex": "nm_miyashiro",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "miyashiro_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "miyashiro_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

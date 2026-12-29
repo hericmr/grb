@@ -1,0 +1,94 @@
+{
+ "slug_asset": "duque-de-caxias",
+ "titulo": "Busto do Duque de Caxias (jardim atrás do Aquário)",
+ "centro": [
+  3262.6,
+  6220
+ ],
+ "giro_graus": 90,
+ "raio_visivel": 300,
+ "raio_colisao": 5,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   9
+  ],
+  [
+   1,
+   6,
+   7
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5
+  ],
+  "park_local": [
+   3,
+   26
+  ],
+  "foto_frente_local": [
+   0.5,
+   4.6
+  ],
+  "foto_frente_altura": 2.2,
+  "foto_iso_local": [
+   4,
+   5
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "caxias_busto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "caxias_pilar",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "orla_granito_verde",
+   "escala_uv": 0.6,
+   "luz": 0.8
+  },
+  {
+   "tipo": "malha",
+   "arq": "caxias_tampo",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "caxias_cerca",
+   "x": 2.9,
+   "y": -2.6,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

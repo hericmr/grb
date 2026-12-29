@@ -1,0 +1,185 @@
+{
+ "slug_asset": "acrino-barboza-de-freitas",
+ "titulo": "Acrino Barboza de Freitas (Largo do São Bento)",
+ "centro": [
+  314.0,
+  789.5
+ ],
+ "giro_graus": 0.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.6,
+   4.0
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   6.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   8,
+   9
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 2.9,
+   "l": 0.92,
+   "w": 0.84
+  },
+  {
+   "tipo": "circ",
+   "x": 2.356,
+   "y": 0.976,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": 0.976,
+   "y": 2.356,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": -0.976,
+   "y": 2.356,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": -2.356,
+   "y": 0.976,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": -2.356,
+   "y": -0.976,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": -0.976,
+   "y": -2.356,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": 0.976,
+   "y": -2.356,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": 2.356,
+   "y": -0.976,
+   "r": 0.14
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": 1.341,
+   "y": 1.125,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": -1.341,
+   "y": 1.125,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": -1.341,
+   "y": -1.125,
+   "r": 0.36
+  },
+  {
+   "tipo": "circ",
+   "x": 1.341,
+   "y": -1.125,
+   "r": 0.36
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.19,
+    3.185
+   ],
+   "b": [
+    0.19,
+    3.185
+   ],
+   "z0": 0.92,
+   "z1": 1.3,
+   "tex": "nm_acrino",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "acrino_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "acrino_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "acrino_telhado",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "acrino_copa",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

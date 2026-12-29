@@ -1,0 +1,35 @@
+{
+  "id_cartografia": "58",
+  "slug_asset": "concha-acustica",
+  "titulo": "Concha Acústica",
+  "centro": [1088.5, 4447.5],
+  "giro_graus": 137.0,
+  "raio_visivel": 480,
+  "raio_colisao": 24,
+  "distancia_lod": 140,
+  "excluir_pontos": [
+    [1074.44, 4448.45],
+    [1076.19, 4449.38],
+    [1077.88, 4450.46],
+    [1079.58, 4451.17],
+    [1081.37, 4451.91],
+    [1100.28, 4449.32],
+    [1094.6, 4454.1],
+    [1083.4, 4442.1]
+  ],
+  "sem_arvores": [[0, 14, 10], [0, 0, 14]],
+  "spawn": {
+    "pos_local": [0, 17.5],
+    "park_local": [11.0, 17.0],
+    "foto_frente_local": [0, 21.5],
+    "foto_frente_altura": 7.8,
+    "foto_iso_local": [21.0, 17.0],
+    "foto_iso_altura": 13.5
+  },
+  "colisao": [
+    {"tipo": "circ", "x": 0, "y": -1.5, "r": 8.4}
+  ],
+  "pecas": [
+    {"tipo": "concha_acustica"}
+  ]
+}

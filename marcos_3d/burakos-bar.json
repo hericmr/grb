@@ -1,0 +1,420 @@
+{
+ "slug_asset": "burakos-bar",
+ "id_cartografia": "105",
+ "titulo": "Burakos Bar",
+ "centro": [
+  630.6,
+  88.83
+ ],
+ "giro_graus": 209.2,
+ "raio_visivel": 420,
+ "raio_colisao": 24,
+ "distancia_lod": 80,
+ "excluir_pontos": [
+  [
+   621.8,
+   97.2
+  ],
+  [
+   635.2,
+   104.1
+  ]
+ ],
+ "sem_arvores": [
+  [
+   0,
+   -8,
+   12
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   -3,
+   3.6
+  ],
+  "park_local": [
+   -10,
+   5
+  ],
+  "foto_frente_local": [
+   -1,
+   8
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   -16,
+   16
+  ],
+  "foto_iso_altura": 10
+ },
+ "gente": [
+  {
+   "x": -4.35,
+   "y": 0.9,
+   "z": 0.02,
+   "giro": -90,
+   "pose": "sentado",
+   "objeto": "-",
+   "camisa": "#3f5f8f",
+   "calca": "#2f3a44",
+   "pele": "#e0b089"
+  },
+  {
+   "x": 0.15,
+   "y": 1.2,
+   "z": 0.02,
+   "giro": -90,
+   "pose": "sentado",
+   "objeto": "-",
+   "camisa": "#f3f1ec",
+   "calca": "#3a3a3e",
+   "pele": "#a46a45"
+  },
+  {
+   "x": 2.85,
+   "y": 0.6,
+   "z": 0.02,
+   "giro": -90,
+   "pose": "sentado",
+   "objeto": "-",
+   "camisa": "#6aa0a8",
+   "calca": "#5a5f6a",
+   "pele": "#c98f68"
+  },
+  {
+   "x": -6.5,
+   "y": 1.72,
+   "z": 0,
+   "giro": 180,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#e9e6de",
+   "calca": "#5a5f6a",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -0.696,
+   "y": 2.153,
+   "z": 0,
+   "giro": 155,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#7a8f4a",
+   "calca": "#5a5f6a",
+   "pele": "#5a3524"
+  },
+  {
+   "x": 3.875,
+   "y": 2.599,
+   "z": 0,
+   "giro": 130,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#e9e6de",
+   "calca": "#22262c",
+   "pele": "#e0b089"
+  },
+  {
+   "x": 7.495,
+   "y": 1.186,
+   "z": 0,
+   "giro": 105,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#8f2f3a",
+   "calca": "#2f3a44",
+   "pele": "#a46a45"
+  },
+  {
+   "x": -9.889,
+   "y": 1.092,
+   "z": 0,
+   "giro": 80,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f1ec",
+   "calca": "#2f3a44",
+   "pele": "#c98f68"
+  },
+  {
+   "x": -5.78,
+   "y": 1.1,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#5a4a6a",
+   "calca": "#7a6a55",
+   "pele": "#5a3524"
+  },
+  {
+   "x": -0.438,
+   "y": 1.238,
+   "z": 0,
+   "giro": 65,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#e9e6de",
+   "calca": "#2f3a44",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": 3.863,
+   "y": 1.648,
+   "z": 0,
+   "giro": 40,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#3f5f8f",
+   "calca": "#22262c",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": 6.96,
+   "y": 0.401,
+   "z": 0,
+   "giro": 15,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#8f2f3a",
+   "calca": "#7a6a55",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -10.625,
+   "y": 0.491,
+   "z": 0,
+   "giro": -10,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#8f2f3a",
+   "calca": "#2f3a44",
+   "pele": "#c98f68"
+  },
+  {
+   "x": -6.5,
+   "y": 0.48,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#8f2f3a",
+   "calca": "#5a5f6a",
+   "pele": "#c98f68"
+  },
+  {
+   "x": -1.304,
+   "y": 0.847,
+   "z": 0,
+   "giro": -25,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#b04a6a",
+   "calca": "#22262c",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": 2.925,
+   "y": 1.801,
+   "z": 0,
+   "giro": -50,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#7a8f4a",
+   "calca": "#7a6a55",
+   "pele": "#5a3524"
+  },
+  {
+   "x": 6.105,
+   "y": 0.814,
+   "z": 0,
+   "giro": -75,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2f3a44",
+   "calca": "#7a6a55",
+   "pele": "#a46a45"
+  },
+  {
+   "x": -11.111,
+   "y": 1.308,
+   "z": 0,
+   "giro": -100,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#7a8f4a",
+   "calca": "#22262c",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": -7.22,
+   "y": 1.1,
+   "z": 0,
+   "giro": -90,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#d9b48a",
+   "calca": "#2f3a44",
+   "pele": "#a46a45"
+  },
+  {
+   "x": -1.562,
+   "y": 1.762,
+   "z": 0,
+   "giro": -115,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#3f5f8f",
+   "calca": "#7a6a55",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": 2.937,
+   "y": 2.752,
+   "z": 0,
+   "giro": -140,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#3f5f8f",
+   "calca": "#2f3a44",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": 6.64,
+   "y": 1.599,
+   "z": 0,
+   "giro": -165,
+   "pose": "em_pe",
+   "objeto": "caneca",
+   "camisa": "#d9b48a",
+   "calca": "#3a3a3e",
+   "pele": "#a46a45"
+  },
+  {
+   "x": -10.375,
+   "y": 1.909,
+   "z": 0,
+   "giro": -190,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#6aa0a8",
+   "calca": "#5a5f6a",
+   "pele": "#c98f68"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -2.35,
+   "y": -10.4,
+   "l": 26.5,
+   "w": 18.2
+  },
+  {
+   "tipo": "ret",
+   "x": -0.6,
+   "y": -1.1,
+   "l": 1.3,
+   "w": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -3.6,
+   "y": 1.6,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 0.9,
+   "y": 2.0,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": -3.6,
+   "y": 0.9,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 0.9,
+   "y": 1.2,
+   "r": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 3.6,
+   "y": 0.6,
+   "r": 0.5
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "ramo",
+   "a": [
+    -7.0,
+    -1.2,
+    5.4
+   ],
+   "b": [
+    -7.0,
+    -0.2,
+    5.4
+   ],
+   "r0": 0.03,
+   "cor": "#3a3e42",
+   "lados": 6
+  },
+  {
+   "tipo": "malha",
+   "arq": "burakos_casas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.85,
+    -1.188
+   ],
+   "b": [
+    -1.5,
+    -1.188
+   ],
+   "z0": 0,
+   "z1": 2.7,
+   "tex": "burakos_lambe",
+   "u1": 1.0,
+   "v0": 1.0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.85,
+    -1.185
+   ],
+   "b": [
+    0.15,
+    -1.185
+   ],
+   "z0": 3.52,
+   "z1": 4.27,
+   "tex": "burakos_placa",
+   "u1": 1.0,
+   "v0": 1.0
+  },
+  {
+   "tipo": "malha",
+   "arq": "burakos_gente",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

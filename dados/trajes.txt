@@ -1,0 +1,57 @@
+# Gerado por gerar_moradores.py: nome malha acessórios. A ordem é a do atlas dados/moradores.png.
+piloto 1 capacete:e8e8e4 selete:d2452f
+instrutora 2 oculos:16181c radio:f0c020
+turista 9 chapeu:e8d6a4:aba camera:222428
+mochileiro 3 mochila:c8553a
+pescador 4
+pescador-velho 7
+marisqueira 2 saia:3a5a8a:e9d9a0 lenco:f0c84a
+barqueiro 0 bone:efe9da
+dona-do-bar 5 avental:f4f0e4 saia:5a3f4a:5a3f4a
+viuva 2 saia:17151a:2a2730 veu:1c1a20 flores:f2f0ea
+coveiro 1 bone:4a524c
+enlutado 6 flores:f2d8dc
+florista 5 avental:4f8a4a saia:4a6a4a:4a6a4a
+capoeirista 11 corda:e8b52c
+capoeirista-2 0 corda:2f6fb0
+mestre 5 turbante:e8ac2c colar:f4f2ea
+dancarina 2 saia:e8ac2c:c43034 turbante:c43034 colar:e8ac2c
+grafiteira 9 mascara:e8e6e0
+violonista 6 chapeu:f1ead2:panama
+cavaquinista 0 chapeu:efe2b8:palheta
+flautista 2 saia:1f5f7f:2f7f9f flor:e0486a colar:efe2b8
+pandeirista 11 chapeu:3a2a4a:panama
+senhora-lilas 9 oculos-grau:2a2a30 colar:f4f2ea
+senhor-polo 6 chapeu:f1efe6:boina
+senhora-azul 5 colar:efe2b8 leque:c8372d
+sambista 1 chapeu:2a2c33:panama
+garcom 6 avental:1c1c20
+surfista 3 colar:efe2b8
+boemia 5 brincos:f0c84a
+torcedor 8
+skatista 3 bone:5a2a6a
+skatista-2 9 joelheira:17151a
+skatista-3 11 bone:c8372d joelheira:17151a
+monitora 2 oculos-grau:c0264a prancheta:8a5a34
+pintor 8 chapeu:7a2a34:boina paleta:b07a44
+visitante 5 saia:7a4a3a:9a6a4a bolsa:c89a4a
+poeta 6 chapeu:d8c49a:panama
+corredora 2 viseira:f4f2ea
+batuqueiro 0 bone:f0c84a
+batuqueira 5 colar:c8372d brincos:f4f2ea
+punk 1 moicano:3ac84a brincos:c8ccd0
+roqueira 9 colar:c8ccd0
+filha-de-santo 5 saia:f8f6f0:e6e2d6 turbante:f8f6f0 colar:2f6fb0
+oga 11 gorro:f8f6f0 colar:c43034
+guarda-vidas 1 bone:c8372d apito:f4f2ea
+professora 9 oculos-grau:2a2a30 bolsa:7a3a5a
+funcionario 12 bone:4a7ab0
+porteiro 10 radio:202328 bone:22304a
+instrutor-surfe 3 apito:f0c84a
+banhista 2
+guia-do-aquario 5 radio:202328
+morador 0 oculos:16181c
+cavaleiro 1 capacete:22252b
+condutor 6 bone:1c1c20
+terapeuta 5
+veterinaria 9 oculos-grau:2a2a30

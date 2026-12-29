@@ -1,0 +1,118 @@
+{
+ "slug_asset": "molecadinha",
+ "titulo": "Molecadinha (Praça dos Andradas)",
+ "centro": [
+  796.0,
+  467.0
+ ],
+ "giro_graus": 107.0,
+ "raio_visivel": 280,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.6,
+   3.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1,
+   6
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": -0.322,
+   "y": 1.516,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -1.3,
+   "y": 0.844,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -1.516,
+   "y": -0.322,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -0.844,
+   "y": -1.3,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 0.322,
+   "y": -1.516,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 1.3,
+   "y": -0.844,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 1.516,
+   "y": 0.322,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 0.844,
+   "y": 1.3,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 1.4
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "moleca_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_mosaico_claro",
+   "escala_uv": -1.6
+  },
+  {
+   "tipo": "malha",
+   "arq": "moleca_aco",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "slug_asset": "santos-dumont",
+ "titulo": "Busto de Santos Dumont (orla da Aparecida)",
+ "centro": [
+  2694,
+  5411
+ ],
+ "giro_graus": 226,
+ "raio_visivel": 340,
+ "raio_colisao": 6,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   5.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5.6
+  ],
+  "park_local": [
+   3,
+   34
+  ],
+  "foto_frente_local": [
+   0.4,
+   5
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   5,
+   4
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 2.093,
+   "y": -2.678,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 2.742,
+   "y": -2.009,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 3.185,
+   "y": -1.187,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 3.388,
+   "y": -0.277,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 3.335,
+   "y": 0.655,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 3.032,
+   "y": 1.537,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 2.499,
+   "y": 2.304,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 1.779,
+   "y": 2.896,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 0.924,
+   "y": 3.271,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": 0.0,
+   "y": 3.399,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -0.924,
+   "y": 3.271,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -1.779,
+   "y": 2.896,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -2.499,
+   "y": 2.304,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -3.032,
+   "y": 1.537,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -3.335,
+   "y": 0.655,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -3.388,
+   "y": -0.277,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -3.185,
+   "y": -1.187,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -2.742,
+   "y": -2.009,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -2.093,
+   "y": -2.678,
+   "r": 0.22
+  },
+  {
+   "tipo": "circ",
+   "x": -2.3,
+   "y": -0.6,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": -1.5,
+   "y": -2.0,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 1.4,
+   "y": -2.0,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 2.4,
+   "y": -0.3,
+   "r": 0.12
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.355,
+    0.264
+   ],
+   "b": [
+    0.355,
+    0.264
+   ],
+   "z0": 1.03,
+   "z1": 1.59,
+   "tex": "orla_dumont",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.006
+  },
+  {
+   "tipo": "malha",
+   "arq": "dumont_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "orla_pedrinhas",
+   "escala_uv": -2.4
+  },
+  {
+   "tipo": "malha",
+   "arq": "dumont_conjunto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

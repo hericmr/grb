@@ -1,0 +1,96 @@
+{
+ "slug_asset": "santo-antonio-do-embare",
+ "titulo": "Santo Antônio do Embaré, pregando aos peixes",
+ "centro": [
+  2022.5,
+  4859.5
+ ],
+ "giro_graus": 211.0,
+ "raio_visivel": 360,
+ "raio_colisao": 16,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.2,
+   9.6
+  ],
+  "park_local": [
+   0,
+   22
+  ],
+  "foto_frente_local": [
+   -2,
+   11.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   10,
+   10
+  ],
+  "foto_iso_altura": 6
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 7.92
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.5,
+    8.84
+   ],
+   "b": [
+    0.5,
+    8.84
+   ],
+   "z0": 0.22,
+   "z1": 0.78,
+   "tex": "nm_antonio",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.155
+  },
+  {
+   "tipo": "malha",
+   "arq": "santonio_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "santonio_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "santonio_agua",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

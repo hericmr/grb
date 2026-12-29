@@ -1,0 +1,71 @@
+{
+ "slug_asset": "o-pneu-furou",
+ "titulo": "O Pneu Furou (ciclovia, perto do canal 6)",
+ "centro": [
+  3108.2,
+  5849.4
+ ],
+ "giro_graus": 226,
+ "raio_visivel": 300,
+ "raio_colisao": 5,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5
+  ],
+  "park_local": [
+   3,
+   22
+  ],
+  "foto_frente_local": [
+   0,
+   5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   4,
+   4
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.035,
+   "l": 2.8,
+   "w": 0.37
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "pneu_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "orla_paralelepipedo",
+   "escala_uv": -4.1
+  },
+  {
+   "tipo": "malha",
+   "arq": "pneu_bicicleta",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

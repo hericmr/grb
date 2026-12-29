@@ -1,0 +1,202 @@
+{
+ "slug_asset": "policlinica-vila-mathias",
+ "id_cartografia": "311",
+ "titulo": "Policlínica Vila Mathias",
+ "centro": [
+  1571.4,
+  2097.4
+ ],
+ "giro_graus": 6.1,
+ "raio_visivel": 380,
+ "raio_colisao": 45,
+ "distancia_lod": 100,
+ "excluir_pontos": [
+  [
+   1572.2,
+   2090.5
+  ]
+ ],
+ "sem_arvores": [],
+ "spawn": {
+  "pos_local": [
+   -1.4,
+   3.2
+  ],
+  "park_local": [
+   0,
+   6.5
+  ],
+  "foto_frente_local": [
+   6,
+   8
+  ],
+  "foto_frente_altura": 2.0,
+  "foto_iso_local": [
+   10,
+   22
+  ],
+  "foto_iso_altura": 13
+ },
+ "gente": [
+  {
+   "x": -3.4,
+   "y": 1.4,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2c3f6a",
+   "calca": "#5a5f6a",
+   "pele": "#a46a45"
+  },
+  {
+   "x": -2.0,
+   "y": 1.9,
+   "z": 0,
+   "giro": 180,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#2f3a44",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": 1.4,
+   "y": 2.2,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#7a6a55",
+   "pele": "#c98f68"
+  },
+  {
+   "x": 2.3,
+   "y": 2.2,
+   "z": 0,
+   "giro": 270,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#5a5f6a",
+   "pele": "#5a3524"
+  },
+  {
+   "x": 5.2,
+   "y": 1.6,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#2f3a44",
+   "pele": "#5a3524"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -7.0,
+   "l": 13.9,
+   "w": 14.0
+  },
+  {
+   "tipo": "ret",
+   "x": -1.4,
+   "y": 0.15,
+   "l": 3.0,
+   "w": 0.3
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -6.95,
+    0
+   ],
+   "b": [
+    -6.15,
+    0
+   ],
+   "z0": 0,
+   "z1": 7.6,
+   "tex": "poli_preta",
+   "u1": 0.4,
+   "v0": 3.8,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    4.35,
+    0
+   ],
+   "b": [
+    6.95,
+    0
+   ],
+   "z0": 0,
+   "z1": 7.6,
+   "tex": "poli_preta",
+   "u1": 1.3,
+   "v0": 3.8,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    6.95,
+    0
+   ],
+   "b": [
+    6.95,
+    -14.0
+   ],
+   "z0": 0,
+   "z1": 7.2,
+   "tex": "upa_branca",
+   "u1": 7,
+   "v0": 3.8,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -2.95,
+    0.3
+   ],
+   "b": [
+    0.15,
+    0.3
+   ],
+   "z0": 4.0,
+   "z1": 5.16,
+   "tex": "poli_mathias",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.12
+  },
+  {
+   "tipo": "malha",
+   "arq": "polimathias_predio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "polimathias_detalhes",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

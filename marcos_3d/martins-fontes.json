@@ -1,0 +1,85 @@
+{
+ "slug_asset": "martins-fontes",
+ "titulo": "Busto de Martins Fontes (orla do canal 2)",
+ "centro": [
+  39,
+  4174
+ ],
+ "giro_graus": 182,
+ "raio_visivel": 300,
+ "raio_colisao": 5,
+ "distancia_lod": 60,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   1,
+   4.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5
+  ],
+  "park_local": [
+   3,
+   24
+  ],
+  "foto_frente_local": [
+   0.5,
+   4.6
+  ],
+  "foto_frente_altura": 1.9,
+  "foto_iso_local": [
+   4,
+   4
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "martins_busto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.352,
+    0.322
+   ],
+   "b": [
+    0.352,
+    0.322
+   ],
+   "z0": 0.1,
+   "z1": 1.765,
+   "tex": "orla_martins",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "martins_cerca",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

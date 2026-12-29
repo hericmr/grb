@@ -1,0 +1,196 @@
+{
+ "slug_asset": "ninfa-do-orquidario",
+ "titulo": "Ninfa do Orquidário",
+ "centro": [
+  -927.0,
+  3848.0
+ ],
+ "giro_graus": 270.0,
+ "raio_visivel": 220,
+ "raio_colisao": 24,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0.4,
+   4.6
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   0,
+   7
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   8,
+   12
+  ],
+  "foto_iso_altura": 6
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 7.0,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 7.0,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 9.6,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 9.6,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 12.2,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 12.2,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 14.8,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 14.8,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 17.4,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 17.4,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": -1.95,
+   "y": 20.0,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 1.95,
+   "y": 20.0,
+   "l": 0.56,
+   "w": 0.56
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.1,
+   "l": 3.8,
+   "w": 3.4
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_tanque",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_seixo",
+   "escala_uv": 0.9
+  },
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_pilar",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_pilar",
+   "escala_uv": 0.8
+  },
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_marmore",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_agua",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "ninfaorq_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

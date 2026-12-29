@@ -1,0 +1,275 @@
+{
+ "slug_asset": "padre-voador",
+ "titulo": "Bartolomeu de Gusmão, o Padre Voador (Praça Rui Barbosa)",
+ "centro": [
+  1000,
+  334
+ ],
+ "giro_graus": 104.0,
+ "raio_visivel": 460,
+ "raio_colisao": 50,
+ "distancia_lod": 110,
+ "excluir_pontos": [
+  [
+   1010.1,
+   332.4
+  ]
+ ],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   9
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2,
+   9
+  ],
+  "park_local": [
+   28,
+   0
+  ],
+  "foto_frente_local": [
+   -4,
+   11
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   12,
+   14
+  ],
+  "foto_iso_altura": 9
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 3.1
+  },
+  {
+   "tipo": "ret",
+   "x": -1.35,
+   "y": 3.375,
+   "l": 0.4,
+   "w": 1.85
+  },
+  {
+   "tipo": "ret",
+   "x": 1.35,
+   "y": 3.375,
+   "l": 0.4,
+   "w": 1.85
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 3.275,
+   "l": 2.3,
+   "w": 1.65
+  },
+  {
+   "tipo": "circ",
+   "x": -9.2,
+   "y": 7,
+   "r": 0.45
+  },
+  {
+   "tipo": "circ",
+   "x": 9.2,
+   "y": 7,
+   "r": 0.45
+  },
+  {
+   "tipo": "circ",
+   "x": -9.2,
+   "y": -7,
+   "r": 0.45
+  },
+  {
+   "tipo": "circ",
+   "x": 9.2,
+   "y": -7,
+   "r": 0.45
+  },
+  {
+   "tipo": "circ",
+   "x": 12.38,
+   "y": -16.485,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 14.314,
+   "y": -6.661,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 14.307,
+   "y": 3.647,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 13.572,
+   "y": 15.167,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 1.951,
+   "y": -16.976,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -10.176,
+   "y": -16.014,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -21.092,
+   "y": -14.323,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -17.945,
+   "y": -3.771,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -11.161,
+   "y": 6.905,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -0.736,
+   "y": 13.582,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 10.729,
+   "y": 4.41,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 4.468,
+   "y": 10.705,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -4.41,
+   "y": 10.729,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -10.729,
+   "y": -4.41,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -4.468,
+   "y": -10.705,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 4.41,
+   "y": -10.729,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 10.705,
+   "y": -4.468,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.72,
+    2.45
+   ],
+   "b": [
+    0.72,
+    2.45
+   ],
+   "z0": 1.85,
+   "z1": 2.72,
+   "tex": "nm_padre",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.46,
+    -2.3
+   ],
+   "b": [
+    -0.46,
+    -2.3
+   ],
+   "z0": 2.2,
+   "z1": 2.75,
+   "tex": "nm_rei",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.03
+  },
+  {
+   "tipo": "malha",
+   "arq": "padre_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_mosaico",
+   "escala_uv": -1.6
+  },
+  {
+   "tipo": "malha",
+   "arq": "padre_figuras",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "padre_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "padre_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

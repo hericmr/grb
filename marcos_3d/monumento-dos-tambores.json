@@ -1,0 +1,77 @@
+{
+ "slug_asset": "monumento-dos-tambores",
+ "titulo": "Monumento dos Tambores (divisa com São Vicente)",
+ "centro": [
+  -3356.0,
+  2245.0
+ ],
+ "giro_graus": 307.0,
+ "raio_visivel": 420,
+ "raio_colisao": 6,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.6,
+   1.5
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -3,
+   12
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   8,
+   13
+  ],
+  "foto_iso_altura": 6
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.0,
+   "w": 1.0
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.34,
+    0.505
+   ],
+   "b": [
+    0.34,
+    0.505
+   ],
+   "z0": 1.35,
+   "z1": 1.75,
+   "tex": "nm_tambores",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "tambores_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "slug_asset": "quintino-de-lacerda",
+ "titulo": "Major Quintino de Lacerda (Praça Coimbra)",
+ "centro": [
+  569,
+  1438
+ ],
+ "giro_graus": 180.0,
+ "raio_visivel": 300,
+ "raio_colisao": 20,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   4
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.9,
+   2.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -2,
+   4.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.6,
+   "w": 0.76
+  },
+  {
+   "tipo": "circ",
+   "x": -0.0,
+   "y": 4.8,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 3.7,
+   "y": 1.8,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -4.0,
+   "y": 2.5,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 0.4,
+   "y": 7.6,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": 4.6,
+   "y": -5.5,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -5.2,
+   "y": -4.8,
+   "r": 0.3
+  },
+  {
+   "tipo": "circ",
+   "x": -2.4,
+   "y": 1.4,
+   "r": 0.16
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.4,
+    0.06
+   ],
+   "b": [
+    0.4,
+    0.06
+   ],
+   "z0": 1.2,
+   "z1": 1.8,
+   "tex": "nm_quintino",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.66,
+    0.38
+   ],
+   "b": [
+    0.66,
+    0.38
+   ],
+   "z0": 2.21,
+   "z1": 2.36,
+   "tex": "nm_quintino_b",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "quintino_busto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "quintino_praca",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "quintino_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

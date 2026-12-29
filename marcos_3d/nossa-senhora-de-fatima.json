@@ -1,0 +1,104 @@
+{
+ "slug_asset": "nossa-senhora-de-fatima",
+ "titulo": "Nossa Senhora de Fátima (Zona Noroeste)",
+ "centro": [
+  -2118.0,
+  456.0
+ ],
+ "giro_graus": 150.0,
+ "raio_visivel": 450,
+ "raio_colisao": 11,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   8.5
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1,
+   15
+  ],
+  "foto_frente_altura": 2.2,
+  "foto_iso_local": [
+   10,
+   15
+  ],
+  "foto_iso_altura": 7
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": -9.5,
+   "y": 5.5,
+   "r": 0.2
+  },
+  {
+   "tipo": "circ",
+   "x": 9.5,
+   "y": 6.0,
+   "r": 0.2
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -1.2,
+   "l": 7.8,
+   "w": 5.4
+  },
+  {
+   "tipo": "circ",
+   "x": 5.2,
+   "y": 0.6,
+   "r": 1.5
+  },
+  {
+   "tipo": "circ",
+   "x": -5.0,
+   "y": 1.2,
+   "r": 1.2
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "fatima_imagem",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "fatima_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "fatima_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

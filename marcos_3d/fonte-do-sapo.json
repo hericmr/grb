@@ -1,0 +1,33 @@
+{
+  "id_cartografia": "25",
+  "slug_asset": "fonte-do-sapo",
+  "titulo": "Fonte do Sapo",
+  "centro": [2750.59, 5480.50],
+  "giro_graus": -143,
+  "raio_visivel": 320,
+  "raio_colisao": 30,
+  "distancia_lod": 70,
+  "excluir_pontos": [],
+  "sem_arvores": [[0,0,17.5],[-19,1,4],[19,1,4],[25,-14,2]],
+  "spawn": {
+    "pos_local": [3, 13.5],
+    "park_local": [-6, 31],
+    "foto_frente_local": [4, 15.5],
+    "foto_frente_altura": 2.4,
+    "foto_iso_local": [8, 20],
+    "foto_iso_altura": 33
+  },
+  "colisao": [
+    {"tipo":"circ","x":0,"y":11.92,"r":0.11},
+    {"tipo":"circ","x":0,"y":-11.92,"r":0.11},
+    {"tipo":"ret","x":0,"y":0,"l":24.84,"w":20.84},
+    {"tipo":"circ","x":-12,"y":0,"r":5.92},
+    {"tipo":"circ","x":12,"y":0,"r":5.92},
+    {"tipo":"ret","x":0,"y":-10.9,"l":5,"w":1.8},
+    {"tipo":"ret","x":21,"y":4,"l":0.68,"w":4},
+    {"tipo":"ret","x":21,"y":-4,"l":0.68,"w":4},
+    {"tipo":"ret","x":-21,"y":4,"l":0.68,"w":4},
+    {"tipo":"ret","x":-21,"y":-4,"l":0.68,"w":4}
+  ],
+  "pecas": [{"tipo":"fonte_sapo"}]
+}

@@ -1,0 +1,18 @@
+{
+  "id_cartografia": "223",
+  "slug_asset": "escultura-100-anos-da-imigracao-japonesa",
+  "titulo": "Escultura 100 Anos da Imigração Japonesa",
+  "centro": [-987.27, 4571.88],
+  "giro_graus": 186.1,
+  "raio_visivel": 500,
+  "raio_colisao": 60,
+  "distancia_lod": 135,
+  "excluir_pontos": [],
+  "spawn": {"pos_local": [0, 18], "park_local": [-8, 24], "foto_frente_local": [0, 19], "foto_frente_altura": 7.5, "foto_iso_local": [15, 22], "foto_iso_altura": 15},
+  "colisao": [
+    {"tipo": "ret", "x": -1.8, "y": 0, "l": 13.6, "w": 3.15}
+  ],
+  "pecas": [
+    {"tipo": "imigracao"}
+  ]
+}

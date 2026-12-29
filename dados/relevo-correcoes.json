@@ -1,0 +1,18 @@
+{
+  "versao": 1,
+  "obs": "Sobreposicoes locais provisionais. Substituir pelas cotas reais quando houver levantamento.",
+  "ilhas": [
+    {
+      "ativa": true,
+      "nome_osm": "Ilha Urubuqueçaba",
+      "id_cartografia": "237",
+      "fonte_contorno": "OSM way 195773474; dados/osm/camadas.json.gz",
+      "fonte_cota": "altura_m estimada da Cartografia Social; não é levantamento topografico",
+      "cota_costa_m": 2.0,
+      "cota_maxima_m": 12.0,
+      "transicao_m": 48,
+      "expoente": 0.55,
+      "confianca": "provisoria"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug_asset": "o-pescador",
+ "titulo": "O Pescador",
+ "centro": [
+  4609.0,
+  6179.0
+ ],
+ "giro_graus": 90.0,
+ "raio_visivel": 420,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.9,
+   1.9
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -2.5,
+   5.5
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 2,
+   "w": 1.84
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.05,
+    0.92
+   ],
+   "b": [
+    0.75,
+    0.92
+   ],
+   "z0": 0.92,
+   "z1": 1.46,
+   "tex": "nm_pescador",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "pescador_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "pescador_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "id_cartografia": "40",
+  "slug_asset": "estadio-urbano-caldeira-vila-belmiro",
+  "titulo": "Vila Belmiro",
+  "centro": [132.3, 2239.5],
+  "giro_graus": 32.8,
+  "raio_visivel": 700,
+  "raio_colisao": 85,
+  "distancia_lod": 260,
+  "excluir_pontos": [[131.8, 2226.3]],
+  "spawn": {
+    "pos_local": [-58.0, 0.0],
+    "park_local": [-58.0, 14.0],
+    "foto_frente_local": [-88.0, 0.0],
+    "foto_frente_altura": 18.0,
+    "foto_iso_local": [-64.0, 92.0],
+    "foto_iso_altura": 50.0
+  },
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 0, "l": 102.0, "w": 135.0}
+  ],
+  "pecas": [
+    {"tipo": "vila_belmiro"}
+  ]
+}

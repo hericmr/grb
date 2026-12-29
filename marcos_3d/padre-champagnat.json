@@ -1,0 +1,116 @@
+{
+ "slug_asset": "padre-champagnat",
+ "titulo": "Padre Champagnat",
+ "centro": [
+  1665.0,
+  2156.0
+ ],
+ "giro_graus": 180.0,
+ "raio_visivel": 300,
+ "raio_colisao": 9,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.6,
+   4.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -2,
+   7.5
+  ],
+  "foto_frente_altura": 2.2,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "excluir_pontos": [
+  [
+   1662,
+   2129.4
+  ]
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 4.0,
+   "w": 2.9
+  },
+  {
+   "tipo": "circ",
+   "x": -3.6,
+   "y": 1.4,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 3.6,
+   "y": 1.4,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "champ_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_mosaico_claro",
+   "escala_uv": -1.6
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.4,
+    0.875
+   ],
+   "b": [
+    0.4,
+    0.875
+   ],
+   "z0": 1.0,
+   "z1": 1.7,
+   "tex": "nm_champagnat",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "champ_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "champ_granito",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "slug_asset": "padrao-dom-henrique",
+ "titulo": "Padrão de Dom Henrique",
+ "centro": [
+  3315.0,
+  6566.0
+ ],
+ "giro_graus": 240.0,
+ "raio_visivel": 700,
+ "raio_colisao": 12,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   -57.48,
+   39.56
+  ],
+  "park_local": [
+   -57.48,
+   42.56
+  ],
+  "foto_frente_local": [
+   5,
+   16
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   14,
+   16
+  ],
+  "foto_iso_altura": 8
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 1.8
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.36,
+    0.52
+   ],
+   "b": [
+    0.36,
+    0.52
+   ],
+   "z0": 1.68,
+   "z1": 2.2,
+   "tex": "nm_padrao",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.52,
+    0.36
+   ],
+   "b": [
+    0.52,
+    -0.36
+   ],
+   "z0": 1.68,
+   "z1": 2.2,
+   "tex": "nm_padrao",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.012
+  },
+  {
+   "tipo": "malha",
+   "arq": "padrao_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

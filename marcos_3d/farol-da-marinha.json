@@ -1,0 +1,159 @@
+{
+ "slug_asset": "farol-da-marinha",
+ "titulo": "Farol da Marinha (Praia do Boqueirão)",
+ "centro": [
+  1845.4,
+  4766.8
+ ],
+ "giro_graus": 213.0,
+ "raio_visivel": 700,
+ "raio_colisao": 10,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   3.4,
+   9.5
+  ],
+  "park_local": [
+   0,
+   20
+  ],
+  "foto_frente_local": [
+   4.6,
+   9.0
+  ],
+  "foto_frente_altura": 1.7,
+  "foto_iso_local": [
+   -11,
+   14
+  ],
+  "foto_iso_altura": 9
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 2.84,
+   "w": 2.84
+  },
+  {
+   "tipo": "ret",
+   "x": -1.665,
+   "y": -0.06,
+   "l": 0.73,
+   "w": 0.94
+  },
+  {
+   "tipo": "ret",
+   "x": -0.72,
+   "y": -1.565,
+   "l": 0.56,
+   "w": 0.29
+  },
+  {
+   "tipo": "ret",
+   "x": 2.5,
+   "y": -8.7,
+   "l": 1.2,
+   "w": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -1.003,
+    1.003
+   ],
+   "b": [
+    1.003,
+    1.003
+   ],
+   "z0": 2.6,
+   "z1": 11.8,
+   "tex": "nm_farol_frente",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    1.003,
+    1.003
+   ],
+   "b": [
+    1.003,
+    -1.003
+   ],
+   "z0": 2.6,
+   "z1": 11.8,
+   "tex": "nm_farol_lado",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    1.003,
+    -1.003
+   ],
+   "b": [
+    -1.003,
+    -1.003
+   ],
+   "z0": 2.6,
+   "z1": 11.8,
+   "tex": "nm_farol_lado",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -1.003,
+    -1.003
+   ],
+   "b": [
+    -1.003,
+    1.003
+   ],
+   "z0": 2.6,
+   "z1": 11.8,
+   "tex": "nm_farol_lado",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0
+  },
+  {
+   "tipo": "malha",
+   "arq": "farol26_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "farol26_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

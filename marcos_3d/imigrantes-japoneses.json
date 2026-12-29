@@ -1,0 +1,102 @@
+{
+ "slug_asset": "imigrantes-japoneses",
+ "titulo": "Monumento aos Imigrantes Japoneses (parque do emissário)",
+ "centro": [
+  -990.6,
+  4284.9
+ ],
+ "giro_graus": 180,
+ "raio_visivel": 340,
+ "raio_colisao": 6,
+ "distancia_lod": 70,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   6
+  ],
+  "park_local": [
+   3,
+   16
+  ],
+  "foto_frente_local": [
+   -1,
+   6
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   5,
+   5
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.6,
+   "w": 1.4
+  },
+  {
+   "tipo": "circ",
+   "x": -2.6,
+   "y": 2.3,
+   "r": 0.8
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.45,
+    0.62
+   ],
+   "b": [
+    0.45,
+    0.62
+   ],
+   "z0": 0.1,
+   "z1": 1.55,
+   "tex": "orla_imigrantes",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "malha",
+   "arq": "imigrantes_grupo",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "imigrantes_verde",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  },
+  {
+   "tipo": "malha",
+   "arq": "imigrantes_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

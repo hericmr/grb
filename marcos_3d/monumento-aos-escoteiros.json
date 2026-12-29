@@ -1,0 +1,67 @@
+{
+ "slug_asset": "monumento-aos-escoteiros",
+ "titulo": "Homenagem aos escoteiros",
+ "centro": [
+  2817.5,
+  5069.0
+ ],
+ "giro_graus": 30.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.8,
+   2.4
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   4,
+   5
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.0,
+   "l": 1.36,
+   "w": 0.86
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 1.35,
+   "l": 0.84,
+   "w": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "escoteiro_chapa",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

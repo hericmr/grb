@@ -1,0 +1,34 @@
+{
+  "id_cartografia": "107",
+  "slug_asset": "casa-da-frontaria-azulejada",
+  "titulo": "Casa da Frontaria Azulejada",
+  "centro": [824.1, 104.7],
+  "giro_graus": 29,
+  "raio_visivel": 360,
+  "raio_colisao": 35,
+  "distancia_lod": 120,
+  "excluir_pontos": [[811, 125]],
+  "spawn": {"pos_local": [0, 37], "park_local": [-6, 37], "foto_frente_local": [0, 40], "foto_frente_altura": 4.6, "foto_iso_local": [14, 50], "foto_iso_altura": 17},
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 12.5, "l": 22, "w": 30},
+    {"tipo": "ret", "x": -7, "y": -15, "l": 8, "w": 25},
+    {"tipo": "ret", "x": 7, "y": -15, "l": 8, "w": 25}
+  ],
+  "pecas": [
+    {"tipo": "bloco", "x": 0, "y": 12.5, "l": 22, "w": 30, "z": 0, "h": 9, "cor": "#eeeade"},
+    {"tipo": "bloco", "x": -7, "y": -15, "l": 8, "w": 25, "z": 0, "h": 8, "cor": "#eeeade"},
+    {"tipo": "bloco", "x": 7, "y": -15, "l": 8, "w": 25, "z": 0, "h": 8, "cor": "#eeeade"},
+    {"tipo": "telhado", "forma": "hipped", "x0": -11.0, "x1": -3.0, "y0": -27.5, "y1": -2.5, "z0": 8, "z1": 9.5, "recuo": 3.2, "tex": "telha", "cor": "#ad5238"},
+    {"tipo": "telhado", "forma": "hipped", "x0": 3.0, "x1": 11.0, "y0": -27.5, "y1": -2.5, "z0": 8, "z1": 9.5, "recuo": 3.2, "tex": "telha", "cor": "#ad5238"},
+    {"tipo": "telhado", "forma": "hipped", "x0": -11.0, "x1": 11.0, "y0": -2.5, "y1": 26.5, "z0": 9, "z1": 10.6, "recuo": 8.8, "tex": "telha", "cor": "#ad5238"},
+    {"tipo": "fachada", "a": [-11, 27.53], "b": [11, 27.53], "z0": 0, "z1": 9, "tex_parede": "azulejo", "escala_uv": 0.48, "friso": {"z0": 4.4, "z1": 4.65, "cor": "#bdb39f"}, "cimalha": {"z0": 8.75, "z1": 9.2, "cor": "#bdb39f"}, "pilastras": {"qtd": 4, "z0": 0, "z1": 9, "largura": 0.35, "cor": "#bdb39f"}, "janelas": [{"tex": "porta_vinho", "qtd": 9, "w": 1.72, "z0": 4.7, "z1": 8.5, "sacada_cor": "#332c32"}]},
+    {"tipo": "frontao", "x": 0, "y": 27.6, "z0": 9.15, "z1": 10.9, "largura": 7, "cor": "#eae5d9", "cor_borda": "#bdb39f"},
+    {"tipo": "painel", "a": [-10.525, 27.55], "b": [-8.674999999999999, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [-8.475, 27.55], "b": [-6.625, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [-6.425, 27.55], "b": [-4.575, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [-1.65, 27.55], "b": [1.65, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [4.575, 27.55], "b": [6.425, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [6.625, 27.55], "b": [8.475, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12},
+    {"tipo": "painel", "a": [8.674999999999999, 27.55], "b": [10.525, 27.55], "z0": 0, "z1": 4.15, "tex": "porta_vinho", "off": 0.12}
+  ]
+}

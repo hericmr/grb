@@ -1,0 +1,27 @@
+{
+  "id_cartografia": "236",
+  "slug_asset": "bolsa-oficial-de-cafe",
+  "titulo": "Bolsa Oficial de Café",
+  "centro": [1044.3, 133.5],
+  "giro_graus": 5.0,
+  "raio_visivel": 560,
+  "raio_colisao": 50,
+  "distancia_lod": 180,
+  "excluir_pontos": [[1034.1, 168.0], [1039.1, 133.3], [1037.6, 99.3]],
+  "sem_arvores": [[0, 40, 12], [-8, 42, 10]],
+  "spawn": {
+    "pos_local": [4.0, 49.0],
+    "park_local": [11.0, 49.0],
+    "foto_frente_local": [4.0, 51.0],
+    "foto_frente_altura": 8.5,
+    "foto_iso_local": [-20.0, 68.0],
+    "foto_iso_altura": 36.0
+  },
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 0, "l": 26.2, "w": 73.6},
+    {"tipo": "circ", "x": -7.15, "y": 35.25, "r": 6.1}
+  ],
+  "pecas": [
+    {"tipo": "bolsa_cafe"}
+  ]
+}

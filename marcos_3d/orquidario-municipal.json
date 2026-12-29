@@ -1,0 +1,29 @@
+{
+  "id_cartografia": "233",
+  "slug_asset": "orquidario-municipal",
+  "titulo": "Orquidário Municipal",
+  "centro": [-890.0, 3848.0],
+  "giro_graus": -90.0,
+  "raio_visivel": 520,
+  "raio_colisao": 32,
+  "distancia_lod": 160,
+  "excluir_pontos": [[-882.89, 3846.84], [-893.38, 3861.14]],
+  "sem_arvores": [[0, 10, 12], [0, -4, 14]],
+  "spawn": {
+    "pos_local": [0, 18.0],
+    "park_local": [8.0, 20.0],
+    "foto_frente_local": [0, 23.5],
+    "foto_frente_altura": 5.2,
+    "foto_iso_local": [19.5, 22.0],
+    "foto_iso_altura": 14.5
+  },
+  "colisao": [
+    {"tipo": "circ", "x": 0, "y": 1.4, "r": 3.05},
+    {"tipo": "ret", "x": -7.7, "y": 8.4, "l": 6.0, "w": 4.6},
+    {"tipo": "ret", "x": 7.7, "y": 8.4, "l": 6.0, "w": 4.6},
+    {"tipo": "ret", "x": 0, "y": -8.2, "l": 13.6, "w": 12.2}
+  ],
+  "pecas": [
+    {"tipo": "orquidario"}
+  ]
+}

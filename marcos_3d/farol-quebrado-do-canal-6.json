@@ -1,0 +1,26 @@
+{
+  "id_cartografia": "225",
+  "slug_asset": "farol-quebrado-do-canal-6",
+  "titulo": "Farol Quebrado do Canal 6",
+  "centro": [2739.27, 6154.50],
+  "giro_graus": 0.0,
+  "raio_visivel": 800,
+  "raio_colisao": 22,
+  "distancia_lod": 180,
+  "excluir_pontos": [],
+  "pisos_sobre_agua": [[0, 6.8, 5.6, 4.0]],
+  "spawn": {
+    "pos_local": [0, 7.3],
+    "park_local": [0, -590.0],
+    "foto_frente_local": [0, 17.5],
+    "foto_frente_altura": 5.5,
+    "foto_iso_local": [15.0, 15.5],
+    "foto_iso_altura": 12.5
+  },
+  "colisao": [
+    {"tipo": "circ", "x": 0, "y": 0, "r": 5.35}
+  ],
+  "pecas": [
+    {"tipo": "farol_quebrado"}
+  ]
+}

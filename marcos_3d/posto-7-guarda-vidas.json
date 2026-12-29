@@ -1,0 +1,301 @@
+{
+ "slug_asset": "posto-7-guarda-vidas",
+ "titulo": "Posto 7 (guarda-vidas e escola náutica)",
+ "centro": [
+  3139.6,
+  5914.9
+ ],
+ "giro_graus": 241.6,
+ "raio_visivel": 460,
+ "raio_colisao": 22,
+ "distancia_lod": 110,
+ "excluir_pontos": [
+  [
+   3136.7,
+   5916.4
+  ]
+ ],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   7
+  ],
+  [
+   0,
+   7,
+   7
+  ],
+  [
+   0,
+   -7,
+   6
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   14
+  ],
+  "park_local": [
+   6,
+   17
+  ],
+  "foto_frente_local": [
+   6,
+   20
+  ],
+  "foto_frente_altura": 2.2,
+  "foto_iso_local": [
+   16,
+   18
+  ],
+  "foto_iso_altura": 9
+ },
+ "gente": [
+  {
+   "x": -5.8,
+   "y": 4.6,
+   "z": 0.05,
+   "giro": 80,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2a78b8",
+   "calca": "#7a6a55",
+   "pele": "#c98f68"
+  },
+  {
+   "x": -5.4,
+   "y": 9.0,
+   "z": 0.05,
+   "giro": 120,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2a78b8",
+   "calca": "#3a3a3e",
+   "pele": "#5a3524"
+  },
+  {
+   "x": 5.8,
+   "y": 5.8,
+   "z": 0.05,
+   "giro": 250,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#d9b48a",
+   "calca": "#3a3a3e",
+   "pele": "#a46a45"
+  },
+  {
+   "x": 6.2,
+   "y": 7.0,
+   "z": 0.05,
+   "giro": 200,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#5a4a6a",
+   "calca": "#2f3a44",
+   "pele": "#e0b089"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 0.7,
+   "l": 6.8,
+   "w": 17.8
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": -7.9,
+   "r": 1.7
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -1.5,
+    9.6
+   ],
+   "b": [
+    1.5,
+    9.6
+   ],
+   "z0": 0.35,
+   "z1": 3.75,
+   "tex": "posto_onda",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -3.4,
+    5.0
+   ],
+   "b": [
+    -3.4,
+    8.2
+   ],
+   "z0": 2.8,
+   "z1": 3.55,
+   "tex": "posto_nautica",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.09
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    3.4,
+    8.2
+   ],
+   "b": [
+    3.4,
+    5.0
+   ],
+   "z0": 2.8,
+   "z1": 3.55,
+   "tex": "posto_nautica",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.09
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    1.15,
+    -0.4
+   ],
+   "b": [
+    1.15,
+    -2.3
+   ],
+   "z0": 3.4,
+   "z1": 8.6,
+   "tex": "pastilha_vinho",
+   "u1": 2,
+   "v0": 5
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -1.15,
+    -2.3
+   ],
+   "b": [
+    -1.15,
+    -0.4
+   ],
+   "z0": 3.4,
+   "z1": 8.6,
+   "tex": "pastilha_vinho",
+   "u1": 2,
+   "v0": 5
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.858,
+    1.074
+   ],
+   "b": [
+    -0.447,
+    1.257
+   ],
+   "z0": 8.15,
+   "z1": 8.75,
+   "tex": "posto_7",
+   "u1": 0.25,
+   "v0": 1,
+   "u0": 0.0,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.447,
+    1.257
+   ],
+   "b": [
+    0.0,
+    1.32
+   ],
+   "z0": 8.15,
+   "z1": 8.75,
+   "tex": "posto_7",
+   "u1": 0.5,
+   "v0": 1,
+   "u0": 0.25,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.0,
+    1.32
+   ],
+   "b": [
+    0.447,
+    1.257
+   ],
+   "z0": 8.15,
+   "z1": 8.75,
+   "tex": "posto_7",
+   "u1": 0.75,
+   "v0": 1,
+   "u0": 0.5,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    0.447,
+    1.257
+   ],
+   "b": [
+    0.858,
+    1.074
+   ],
+   "z0": 8.15,
+   "z1": 8.75,
+   "tex": "posto_7",
+   "u1": 1.0,
+   "v0": 1,
+   "u0": 0.75,
+   "off": 0.03
+  },
+  {
+   "tipo": "malha",
+   "arq": "posto7_corpo",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "posto7_detalhes",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "posto7_caiaques",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

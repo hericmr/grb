@@ -1,0 +1,24 @@
+# Certificado e chave locais da sala
+/.santos-tls/
+*.key
+*.pem
+.env*
+
+# Compilação
+/.build/
+/dist/
+/santos
+/web/motor.*
+__pycache__/
+.venv*/
+*.zip
+
+# Dados pessoais e originais que não podem ser redistribuídos
+*.csv
+*.usdz
+*.skp
+
+# Ferramentas baixadas e rascunhos
+/deps/osm2world/
+/referencias/osm2world/
+/dados/mapa-ajustes-anterior.txt

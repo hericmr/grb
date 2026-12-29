@@ -1,0 +1,354 @@
+{
+ "slug_asset": "policlinica-estuario",
+ "id_cartografia": "289",
+ "titulo": "Policlínica Estuário",
+ "centro": [
+  3770.8,
+  4328.3
+ ],
+ "giro_graus": 36.4,
+ "raio_visivel": 400,
+ "raio_colisao": 50,
+ "distancia_lod": 100,
+ "excluir_pontos": [
+  [
+   3785.6,
+   4308.9
+  ],
+  [
+   3772.9,
+   4325.4
+  ],
+  [
+   3777.4,
+   4317.8
+  ]
+ ],
+ "sem_arvores": [],
+ "spawn": {
+  "pos_local": [
+   -1.2,
+   2.0
+  ],
+  "park_local": [
+   0,
+   8.5
+  ],
+  "foto_frente_local": [
+   -5,
+   9
+  ],
+  "foto_frente_altura": 2.4,
+  "foto_iso_local": [
+   -14,
+   22
+  ],
+  "foto_iso_altura": 16
+ },
+ "gente": [
+  {
+   "x": -1.2,
+   "y": -3.6,
+   "z": 0,
+   "giro": 180,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#5a5f6a",
+   "pele": "#ecc3a2"
+  },
+  {
+   "x": -5.0,
+   "y": -2.6,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f0b72e",
+   "calca": "#3a3a3e",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -4.3,
+   "y": -2.6,
+   "z": 0,
+   "giro": 270,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#7a6a55",
+   "pele": "#e0b089"
+  },
+  {
+   "x": -1.0,
+   "y": 1.4,
+   "z": 0,
+   "giro": 180,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2c3f6a",
+   "calca": "#2f3a44",
+   "pele": "#7a4a30"
+  },
+  {
+   "x": 0.2,
+   "y": -1.6,
+   "z": 0,
+   "giro": 0,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#f3f2ee",
+   "calca": "#7a6a55",
+   "pele": "#e0b089"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -1.6,
+   "y": -19.5,
+   "l": 9.8,
+   "w": 29.0
+  },
+  {
+   "tipo": "ret",
+   "x": 6.9,
+   "y": -17.0,
+   "l": 0.2,
+   "w": 34.0
+  },
+  {
+   "tipo": "ret",
+   "x": -6.925,
+   "y": -17.0,
+   "l": 0.15,
+   "w": 34.0
+  },
+  {
+   "tipo": "ret",
+   "x": -5.15,
+   "y": 0.0,
+   "l": 3.5,
+   "w": 0.16
+  },
+  {
+   "tipo": "ret",
+   "x": 3.9,
+   "y": 0.0,
+   "l": 5.8,
+   "w": 0.16
+  },
+  {
+   "tipo": "ret",
+   "x": 5.1,
+   "y": -5.0,
+   "l": 3.4,
+   "w": 0.16
+  },
+  {
+   "tipo": "ret",
+   "x": -3.6,
+   "y": -1.3,
+   "l": 0.4,
+   "w": 2.6
+  },
+  {
+   "tipo": "ret",
+   "x": 1.2,
+   "y": -1.3,
+   "l": 0.4,
+   "w": 2.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -5.0
+   ],
+   "b": [
+    3.3,
+    -5.0
+   ],
+   "z0": 0,
+   "z1": 3.1,
+   "tex": "poli_branca",
+   "u1": 4.6,
+   "v0": 1.45,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -5.0
+   ],
+   "b": [
+    3.3,
+    -5.0
+   ],
+   "z0": 3.1,
+   "z1": 5.2,
+   "tex": "poli_turquesa",
+   "u1": 4.6,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    3.3,
+    -5.0
+   ],
+   "b": [
+    3.3,
+    -34.0
+   ],
+   "z0": 0,
+   "z1": 3.1,
+   "tex": "poli_branca",
+   "u1": 13.6,
+   "v0": 1.45,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -34.0
+   ],
+   "b": [
+    -6.5,
+    -5.0
+   ],
+   "z0": 0,
+   "z1": 3.1,
+   "tex": "poli_branca",
+   "u1": 13.6,
+   "v0": 1.45,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    3.3,
+    -5.0
+   ],
+   "b": [
+    3.3,
+    -15.0
+   ],
+   "z0": 3.1,
+   "z1": 5.2,
+   "tex": "poli_turquesa",
+   "u1": 4.7,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -15.0
+   ],
+   "b": [
+    -6.5,
+    -5.0
+   ],
+   "z0": 3.1,
+   "z1": 5.2,
+   "tex": "poli_turquesa",
+   "u1": 4.7,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    3.3,
+    -15.0
+   ],
+   "b": [
+    3.3,
+    -34.0
+   ],
+   "z0": 3.1,
+   "z1": 8.5,
+   "tex": "poli_turquesa",
+   "u1": 8.9,
+   "v0": 2.5,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -34.0
+   ],
+   "b": [
+    -6.5,
+    -15.0
+   ],
+   "z0": 3.1,
+   "z1": 8.5,
+   "tex": "poli_turquesa",
+   "u1": 8.9,
+   "v0": 2.5,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.5,
+    -15.0
+   ],
+   "b": [
+    3.3,
+    -15.0
+   ],
+   "z0": 4.0,
+   "z1": 8.5,
+   "tex": "poli_turquesa",
+   "u1": 4.6,
+   "v0": 2.1,
+   "off": 0.02
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -3.5,
+    -5.0
+   ],
+   "b": [
+    2.6,
+    -5.0
+   ],
+   "z0": 3.62,
+   "z1": 4.82,
+   "tex": "poli_estuario",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.12
+  },
+  {
+   "tipo": "malha",
+   "arq": "poliestuario_predio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "poliestuario_detalhes",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

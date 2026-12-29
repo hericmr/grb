@@ -1,0 +1,28 @@
+{
+  "id_cartografia": "51",
+  "slug_asset": "biblioteca-municipal-mario-faria",
+  "titulo": "Biblioteca Municipal \"Mário Faria\"",
+  "centro": [2641.5, 5387.2],
+  "giro_graus": 228.7,
+  "raio_visivel": 340,
+  "raio_colisao": 30,
+  "distancia_lod": 135,
+  "excluir_pontos": [[2638.01, 5390.10], [2641.5, 5387.2]],
+  "sem_arvores": [[0, 9, 8.5], [0, -2, 10], [10, 10, 8]],
+  "spawn": {
+    "pos_local": [0, 15.0],
+    "park_local": [6.0, 20.0],
+    "foto_frente_local": [0, 16.5],
+    "foto_frente_altura": 3.2,
+    "foto_iso_local": [-15.5, 16.5],
+    "foto_iso_altura": 11.5
+  },
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 0, "l": 9.8, "w": 9.4},
+    {"tipo": "ret", "x": 5.38, "y": -1.94, "l": 1.15, "w": 3.5},
+    {"tipo": "ret", "x": 0.35, "y": -8.85, "l": 6.24, "w": 8.36}
+  ],
+  "pecas": [
+    {"tipo": "biblioteca_mario_faria"}
+  ]
+}

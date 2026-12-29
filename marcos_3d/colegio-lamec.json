@@ -1,0 +1,262 @@
+{
+ "slug_asset": "colegio-lamec",
+ "id_cartografia": "23",
+ "titulo": "Colégio Lamec",
+ "centro": [
+  -279.4,
+  2635.7
+ ],
+ "giro_graus": 347.5,
+ "raio_visivel": 420,
+ "raio_colisao": 36,
+ "distancia_lod": 90,
+ "excluir_pontos": [
+  [
+   -282.65,
+   2621.06
+  ]
+ ],
+ "sem_arvores": [
+  [
+   0,
+   2,
+   8
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   -0.3,
+   7.4
+  ],
+  "park_local": [
+   0,
+   11
+  ],
+  "foto_frente_local": [
+   0,
+   18
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   18,
+   24
+  ],
+  "foto_iso_altura": 16
+ },
+ "gente": [
+  {
+   "x": 0.3,
+   "y": 5.4,
+   "z": 0,
+   "giro": 90,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#2f5fc0",
+   "calca": "#5a5f6a",
+   "pele": "#e0b089"
+  },
+  {
+   "x": 2.6,
+   "y": 7.8,
+   "z": 0,
+   "giro": -60,
+   "pose": "em_pe",
+   "objeto": "-",
+   "camisa": "#b04a6a",
+   "calca": "#22262c",
+   "pele": "#a46a45"
+  }
+ ],
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -14.75,
+   "l": 14.0,
+   "w": 32.5
+  },
+  {
+   "tipo": "ret",
+   "x": -8.325,
+   "y": 1.25,
+   "l": 2.55,
+   "w": 0.5
+  },
+  {
+   "tipo": "ret",
+   "x": 8.325,
+   "y": 1.25,
+   "l": 2.55,
+   "w": 0.5
+  },
+  {
+   "tipo": "circ",
+   "x": 7.5,
+   "y": 3.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": 8.25,
+   "y": 3.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": 9.0,
+   "y": 3.6,
+   "r": 0.4
+  },
+  {
+   "tipo": "circ",
+   "x": -5,
+   "y": 3.3,
+   "r": 0.9
+  },
+  {
+   "tipo": "circ",
+   "x": -5,
+   "y": 5.0,
+   "r": 0.9
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -7.0,
+    1.5
+   ],
+   "b": [
+    7.0,
+    1.5
+   ],
+   "z0": 0,
+   "z1": 10.1,
+   "tex": "lamec_pastilha",
+   "u1": 8.75,
+   "v0": 6.312,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    7.0,
+    1.5
+   ],
+   "b": [
+    7.0,
+    -31.0
+   ],
+   "z0": 0,
+   "z1": 10.1,
+   "tex": "lamec_pastilha",
+   "u1": 20,
+   "v0": 6.312,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -7.0,
+    -31.0
+   ],
+   "b": [
+    -7.0,
+    1.5
+   ],
+   "z0": 0,
+   "z1": 10.1,
+   "tex": "lamec_pastilha",
+   "u1": 20,
+   "v0": 6.312,
+   "off": 0.012
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -6.8,
+    1.5
+   ],
+   "b": [
+    -2.2,
+    1.5
+   ],
+   "z0": 6.3,
+   "z1": 7.45,
+   "tex": "lamec_nome",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    2.1,
+    1.5
+   ],
+   "b": [
+    6.8,
+    1.5
+   ],
+   "z0": 6.25,
+   "z1": 7.42,
+   "tex": "lamec_ensino",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.03
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -4.92,
+    1.57
+   ],
+   "b": [
+    -3.48,
+    1.57
+   ],
+   "z0": 3.03,
+   "z1": 5.13,
+   "tex": "lamec_cartaz",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    3.48,
+    1.57
+   ],
+   "b": [
+    4.92,
+    1.57
+   ],
+   "z0": 3.03,
+   "z1": 5.13,
+   "tex": "lamec_cartaz",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.01
+  },
+  {
+   "tipo": "malha",
+   "arq": "carro_4",
+   "x": -5,
+   "y": 4.2,
+   "z": 0.05,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "lamec_predio",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  }
+ ]
+}

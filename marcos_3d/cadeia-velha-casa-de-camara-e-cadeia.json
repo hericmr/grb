@@ -1,0 +1,66 @@
+{
+  "id_cartografia": "220",
+  "slug_asset": "cadeia-velha-casa-de-camara-e-cadeia",
+  "titulo": "Cadeia Velha",
+  "centro": [802.01, 506.22],
+  "giro_graus": -72.92,
+  "raio_visivel": 460,
+  "raio_colisao": 36,
+  "distancia_lod": 140,
+  "excluir_pontos": [[802.01, 506.22]],
+  "spawn": {
+    "pos_local": [0, 27.5],
+    "park_local": [-18, 33.5],
+    "foto_frente_local": [0, 30],
+    "foto_frente_altura": 3.6,
+    "foto_iso_local": [42.0, 36.0],
+    "foto_iso_altura": 22.0
+  },
+  "sem_arvores": [[0, 20, 3]],
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": 0, "l": 49.5, "w": 35.9}
+  ],
+  "pecas": [
+    {"tipo": "bloco", "x": 0, "y": 0, "z": 0.02, "l": 52.0, "w": 38.4, "h": 0.14, "cor": "#cfc8ba", "luz_frente": 0.94},
+    {"tipo": "bloco", "x": 0, "y": 0, "z": 0.16, "l": 49.5, "w": 35.9, "h": 8.65, "cor": "#f2eee6", "luz_frente": 0.95},
+    {"tipo": "fachada", "a": [-24.75, 17.95], "b": [24.75, 17.95], "z0": 0.16, "z1": 8.85, "tex_parede": "reboco_branco", "escala_uv": 6.5, "luz": 1.0,
+     "embasamento": {"h": 1.15, "saliencia": 0.12, "cor": "#bfb09a"},
+     "friso": {"z0": 4.35, "z1": 4.65, "saliencia": 0.16, "cor": "#b49f86"},
+     "cimalha": {"z0": 8.45, "z1": 8.90, "saliencia": 0.28, "cor": "#b8a38a"},
+     "pilastras": {"qtd": 3, "z0": 1.25, "z1": 8.45, "saliencia": 0.14, "largura": 0.62, "cor": "#b49e84"},
+     "janelas": [
+       {"tex": "janela_colonial", "qtd": 9, "w": 1.65, "z0": 1.45, "z1": 3.72, "off": 0.09},
+       {"tex": "janela_colonial", "qtd": 9, "w": 1.65, "z0": 4.88, "z1": 7.65, "off": 0.09, "sacada_cor": "#2a2e2e"}
+     ]},
+    {"tipo": "painel", "tex": "porta_colonial", "a": [-1.25, 17.95], "b": [1.25, 17.95], "z0": 0.25, "z1": 3.95, "off": 0.14, "luz": 1.0},
+    {"tipo": "bloco", "x": 0, "y": 18.65, "z": 0.08, "l": 4.6, "w": 1.4, "h": 0.18, "cor": "#c2b6a4", "luz_frente": 0.96},
+    {"tipo": "fachada", "a": [24.75, -17.95], "b": [-24.75, -17.95], "z0": 0.16, "z1": 8.85, "tex_parede": "reboco_branco", "escala_uv": 6.5, "luz": 0.88,
+     "embasamento": {"h": 1.15, "saliencia": 0.12, "cor": "#bfb09a"},
+     "friso": {"z0": 4.35, "z1": 4.65, "saliencia": 0.16, "cor": "#b49f86"},
+     "cimalha": {"z0": 8.45, "z1": 8.90, "saliencia": 0.28, "cor": "#b8a38a"},
+     "pilastras": {"qtd": 3, "z0": 1.25, "z1": 8.45, "saliencia": 0.14, "largura": 0.62, "cor": "#b49e84"},
+     "janelas": [
+       {"tex": "janela_colonial", "qtd": 9, "w": 1.65, "z0": 1.45, "z1": 3.72, "off": 0.09},
+       {"tex": "janela_colonial", "qtd": 9, "w": 1.65, "z0": 4.88, "z1": 7.65, "off": 0.09, "sacada_cor": "#2a2e2e"}
+     ]},
+    {"tipo": "fachada", "a": [-24.75, -17.95], "b": [-24.75, 17.95], "z0": 0.16, "z1": 8.85, "tex_parede": "reboco_branco", "escala_uv": 6.5, "luz": 0.90,
+     "embasamento": {"h": 1.15, "saliencia": 0.12, "cor": "#bfb09a"},
+     "friso": {"z0": 4.35, "z1": 4.65, "saliencia": 0.16, "cor": "#b49f86"},
+     "cimalha": {"z0": 8.45, "z1": 8.90, "saliencia": 0.28, "cor": "#b8a38a"},
+     "pilastras": {"qtd": 2, "z0": 1.25, "z1": 8.45, "saliencia": 0.14, "largura": 0.62, "cor": "#b49e84"},
+     "janelas": [
+       {"tex": "oculo_colonial", "qtd": 8, "w": 1.15, "z0": 2.35, "z1": 3.50, "off": 0.09},
+       {"tex": "janela_colonial", "qtd": 6, "w": 1.65, "z0": 4.88, "z1": 7.65, "off": 0.09}
+     ]},
+    {"tipo": "fachada", "a": [24.75, 17.95], "b": [24.75, -17.95], "z0": 0.16, "z1": 8.85, "tex_parede": "reboco_branco", "escala_uv": 6.5, "luz": 0.95,
+     "embasamento": {"h": 1.15, "saliencia": 0.12, "cor": "#bfb09a"},
+     "friso": {"z0": 4.35, "z1": 4.65, "saliencia": 0.16, "cor": "#b49f86"},
+     "cimalha": {"z0": 8.45, "z1": 8.90, "saliencia": 0.28, "cor": "#b8a38a"},
+     "pilastras": {"qtd": 2, "z0": 1.25, "z1": 8.45, "saliencia": 0.14, "largura": 0.62, "cor": "#b49e84"},
+     "janelas": [
+       {"tex": "oculo_colonial", "qtd": 8, "w": 1.15, "z0": 2.35, "z1": 3.50, "off": 0.09},
+       {"tex": "janela_colonial", "qtd": 6, "w": 1.65, "z0": 4.88, "z1": 7.65, "off": 0.09}
+     ]},
+    {"tipo": "telhado", "forma": "hipped", "x0": -25.4, "x1": 25.4, "y0": -18.6, "y1": 18.6, "z0": 8.88, "z1": 13.6, "recuo": 10.5, "tex": "telha", "cor": "#b84a2a", "luz": 1.0}
+  ]
+}

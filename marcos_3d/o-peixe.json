@@ -1,0 +1,151 @@
+{
+ "slug_asset": "o-peixe",
+ "titulo": "O Peixe (Via Anchieta, km 64)",
+ "centro": [
+  -2698.0,
+  -283.0
+ ],
+ "giro_graus": 80.0,
+ "raio_visivel": 900,
+ "raio_colisao": 9,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2,
+   10.5
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -6,
+   30
+  ],
+  "foto_frente_altura": 3,
+  "foto_iso_local": [
+   18,
+   26
+  ],
+  "foto_iso_altura": 12
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 5.9,
+   "y": 0.0,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 4.52,
+   "y": 3.792,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 1.025,
+   "y": 5.81,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": -2.95,
+   "y": 5.11,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": -5.544,
+   "y": 2.018,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": -5.544,
+   "y": -2.018,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": -2.95,
+   "y": -5.11,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 1.025,
+   "y": -5.81,
+   "r": 0.25
+  },
+  {
+   "tipo": "circ",
+   "x": 4.52,
+   "y": -3.792,
+   "r": 0.25
+  },
+  {
+   "tipo": "ret",
+   "x": -3.0,
+   "y": 0.0,
+   "l": 1.8,
+   "w": 2.2
+  },
+  {
+   "tipo": "ret",
+   "x": -1.3,
+   "y": 0.0,
+   "l": 1.8,
+   "w": 2.2
+  },
+  {
+   "tipo": "ret",
+   "x": 3.0,
+   "y": 0.0,
+   "l": 1.8,
+   "w": 2.2
+  },
+  {
+   "tipo": "ret",
+   "x": 1.3,
+   "y": 0.0,
+   "l": 1.8,
+   "w": 2.2
+  },
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 1.0
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "peixe_aco",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "peixe_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

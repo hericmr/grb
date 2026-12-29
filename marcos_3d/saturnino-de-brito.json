@@ -1,0 +1,78 @@
+{
+ "slug_asset": "saturnino-de-brito",
+ "titulo": "Monumento a Saturnino de Brito (orla do José Menino)",
+ "centro": [
+  -719.7,
+  4121.8
+ ],
+ "giro_graus": 0,
+ "raio_visivel": 380,
+ "raio_colisao": 6,
+ "distancia_lod": 80,
+ "excluir_pontos": [],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   5.5
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   6.6
+  ],
+  "park_local": [
+   3,
+   -24
+  ],
+  "foto_frente_local": [
+   0.6,
+   7
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   6
+  ],
+  "foto_iso_altura": 3
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0.1,
+   "r": 1.0
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "saturnino_estatua",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "saturnino_cerca",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "saturnino_flores",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

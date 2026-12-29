@@ -1,0 +1,497 @@
+{
+ "santa-casa-da-misericordia-de-santos": {
+  "nome": "Santa Casa da Misericórdia de Santos",
+  "estado": "para aprovar",
+  "nota": "Refeita com várias fotos. Fundos aproximados"
+ },
+ "estatua-de-iemanja-rainha-do-mar": {
+  "nome": "Estátua de Iemanjá - Rainha do Mar",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "ponte-dos-praticos": {
+  "nome": "Ponte dos Práticos",
+  "estado": "para aprovar",
+  "nota": "Refeita com várias fotos. Interior aproximado"
+ },
+ "estatua-de-zito": {
+  "nome": "Estátua de Zito",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "cemiterio-do-paqueta": {
+  "nome": "Cemitério do Paquetá",
+  "estado": "para aprovar",
+  "nota": "Refeito com várias fotos. Posição do portão, capela e disposição dos túmulos aproximadas"
+ },
+ "casa-da-frontaria-azulejada": {
+  "nome": "Casa da Frontaria Azulejada",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "estacao-do-bonde-historico-de-santos": {
+  "nome": "Estação do Bonde Histórico de Santos",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "antigo-engenho-dos-erasmos": {
+  "nome": "Antigo Engenho dos Erasmos",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "ponte-pensil-de-sao-vicente": {
+  "nome": "Ponte Pênsil de São Vicente",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "casa-martim-afonso": {
+  "nome": "Casa Martim Afonso",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "cadeia-velha-casa-de-camara-e-cadeia": {
+  "nome": "Cadeia Velha (Casa de Câmara e Cadeia)",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "fortaleza-da-barra-grande": {
+  "nome": "Fortaleza da Barra Grande",
+  "estado": "para aprovar",
+  "nota": "Refeita com várias fotos. Alturas e morro aproximados"
+ },
+ "casa-do-trem-belico": {
+  "nome": "Casa do Trem Bélico",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "bolsa-oficial-de-cafe": {
+  "nome": "Bolsa Oficial de Café",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "o-portuario": {
+  "nome": "O Portuário",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "fonte-do-sapo": {
+  "nome": "Fonte do Sapo",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "estadio-urbano-caldeira-vila-belmiro": {
+  "nome": "Estádio Urbano Caldeira - Vila Belmiro",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "complexo-esportivo-e-recreativo-reboucas": {
+  "nome": "Complexo esportivo e recreativo Rebouças",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "biblioteca-municipal-mario-faria": {
+  "nome": "Biblioteca Municipal \"Mário Faria\"",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "museu-de-veiculos-memorial-necropole-ecumenica": {
+  "nome": "Museu de Veículos - Memorial Necrópole Ecumênica",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "praiamar-shopping": {
+  "nome": "Praiamar Shopping",
+  "estado": "na fila",
+  "nota": ""
+ },
+ "pinacoteca-benedicto-calixto": {
+  "nome": "Pinacoteca Benedicto Calixto",
+  "estado": "para aprovar",
+  "nota": "Refeita com várias fotos. Fundos e jardim aproximados"
+ },
+ "cinema-no-gonzaga-cine-arte-posto-4": {
+  "nome": "Cinema no Gonzaga - Cine arte Posto 4",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "museu-de-pesca": {
+  "nome": "Museu de Pesca",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "escultura-100-anos-da-imigracao-japonesa": {
+  "nome": "Escultura 100 Anos da Imigração Japonesa",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "aquario-municipal": {
+  "nome": "Aquário Municipal",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Refeito com fotos aéreas e de quatro lados. Alturas e miolo aproximados"
+ },
+ "deck-do-pescador": {
+  "nome": "Deck do Pescador",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "orquidario-municipal": {
+  "nome": "Orquidário Municipal",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "teatro-coliseu": {
+  "nome": "Teatro Coliseu",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "catedral-de-santos": {
+  "nome": "Catedral de Santos",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "basilica-de-santo-antonio-do-embare": {
+  "nome": "Basílica de Santo Antônio do Embaré",
+  "estado": "para aprovar",
+  "nota": "Só a frente segue a foto"
+ },
+ "outeiro-de-santa-catarina": {
+  "nome": "Outeiro de Santa Catarina",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "farol-quebrado-do-canal-6": {
+  "nome": "Farol Quebrado do Canal 6",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "monumento-maes-de-maio": {
+  "nome": "Monumento Mães de Maio",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "teatro-patricia-galvao": {
+  "nome": "Teatro Patrícia Galvão",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "concha-acustica": {
+  "nome": "Concha Acústica",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "sesc-santos": {
+  "nome": "Sesc - Santos",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "lagoa-da-saudade": {
+  "nome": "Lagoa da Saudade",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "morro-da-asa-delta-morro-do-voturua": {
+  "nome": "Morro da Asa Delta (Morro do Voturuá)",
+  "estado": "para aprovar",
+  "nota": "Lote 7, modelado com várias fotos"
+ },
+ "memorial-dos-500-anos": {
+  "nome": "Memorial dos 500 Anos",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "parque-cultural-vila-de-sao-vicente": {
+  "nome": "Parque Cultural Vila de São Vicente",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "teatro-municipal-de-santos": {
+  "nome": "Teatro Municipal de Santos",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "vila-sapo": {
+  "nome": "Vila Sapo",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "trabulsi": {
+  "nome": "Trabulsi",
+  "estado": "para aprovar",
+  "nota": "Fachadas e nomes de lojas aproximados"
+ },
+ "ilha-urubuquecaba": {
+  "nome": "Ilha Urubuqueçaba",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "ilha-diana": {
+  "nome": "Ilha Diana",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "quilombo-jose-theodoro-dos-santos-pereira": {
+  "nome": "Quilombo José Theodoro dos Santos Pereira (Garrafão)",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "chorinho-no-aquario": {
+  "nome": "Chorinho no Aquário",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "infinity-brecho": {
+  "nome": "Infinity Brechó",
+  "estado": "para aprovar",
+  "nota": "Andar de cima suposto"
+ },
+ "praca-do-sesc-santos": {
+  "nome": "Praça do Sesc Santos",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "praca-palmares": {
+  "nome": "Praça Palmares",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "burakos-bar": {
+  "nome": "Burakos Bar",
+  "estado": "para aprovar",
+  "nota": "Ponto da porta suposto"
+ },
+ "clube-do-choro": {
+  "nome": "Clube do Choro",
+  "estado": "para aprovar",
+  "nota": "Fachada suposta, falta foto da frente"
+ },
+ "tenda-de-umbanda-pai-benedito-das-almas": {
+  "nome": "Tenda de Umbanda Pai Benedito das Almas",
+  "estado": "para aprovar",
+  "nota": "Altar não mostrado"
+ },
+ "terra-indigena-paranapua": {
+  "nome": "Terra Indígena Paranapuã",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "batalha-da-conselheiro": {
+  "nome": "Batalha da Conselheiro",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "escola-de-samba-unidos-dos-morros": {
+  "nome": "Escola de Samba Unidos dos Morros",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "escola-de-samba-x-9-irmandade-nossa-senhora-do": {
+  "nome": "Escola de Samba X-9 / Irmandade Nossa Senhora do Rosário dos Homens Pretos",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "marco-oficial-do-quilombo-do-jabaquara": {
+  "nome": "Marco Oficial do Quilombo do Jabaquara",
+  "estado": "para aprovar",
+  "nota": "Lote 7, modelado com várias fotos"
+ },
+ "quilombo-do-pai-felipe": {
+  "nome": "Quilombo do Pai Felipe",
+  "estado": "para aprovar",
+  "nota": "Lote 6, modelado com várias fotos"
+ },
+ "quilombo-do-jabaquara": {
+  "nome": "Quilombo do Jabaquara",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "praca-da-biquinha-de-anchieta": {
+  "nome": "Praça da Biquinha de Anchieta",
+  "estado": "para aprovar",
+  "nota": "Lote 2, modelado com várias fotos"
+ },
+ "praca-olimpio-de-lima": {
+  "nome": "Praça Olímpio de Lima",
+  "estado": "para aprovar",
+  "nota": "Lote 8, modelado com várias fotos"
+ },
+ "torcida-jovem-do-santos": {
+  "nome": "Torcida Jovem do Santos",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "casa-meninos-da-vila-santos-fc-academy": {
+  "nome": "Casa Meninos da Vila - Santos FC Academy",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "bike-santos-estacao-24-estadio-vila-belmiro": {
+  "nome": "Bike Santos - Estação 24 Estádio Vila Belmiro",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "clube-atletico-santa-cecilia": {
+  "nome": "Clube Atlético Santa Cecília",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "praca-abilio-rodrigues-paz": {
+  "nome": "Praça Abílio Rodrigues Paz",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "instituto-cultural-vasco-carmano": {
+  "nome": "Instituto Cultural Vasco Carmano",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "sorveteria-itanhaem": {
+  "nome": "Sorveteria Itanhaém",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "arte-no-dique-espaco-marielle-franco": {
+  "nome": "Arte no Dique / Espaço Marielle Franco",
+  "estado": "para aprovar",
+  "nota": "Fundos aproximados; conferir o terreno"
+ },
+ "palmares-skate-park": {
+  "nome": "Palmares Skate Park",
+  "estado": "para aprovar",
+  "nota": "Lote 2, junto com a Praça Palmares"
+ },
+ "praca-zumbi-dos-palmares": {
+  "nome": "Praça Zumbi dos Palmares",
+  "estado": "para aprovar",
+  "nota": "Lote 2, junto com a Praça Palmares"
+ },
+ "igreja-batista-calvario": {
+  "nome": "Igreja Batista Calvário",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "igreja-santa-josefina-bakhita": {
+  "nome": "Igreja Santa Josefina Bakhita",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "sociedade-espirita-do-anjo-da-guarda": {
+  "nome": "Sociedade Espírita do Anjo da Guarda",
+  "estado": "falta foto",
+  "nota": ""
+ },
+ "maclixo-praia": {
+  "nome": "MacLixo da Praia",
+  "estado": "pronto",
+  "nota": ""
+ },
+ "ume-dos-andradas-l-bercario-maternal-jardim-e": {
+  "nome": "UME Dos Andradas",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Frente pelas fotos; pátio e fundos supostos"
+ },
+ "e-e-prof-primo-ferreira": {
+  "nome": "E.E. Prof. Primo Ferreira",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Frente pelas fotos; pátio e fundos supostos"
+ },
+ "colegio-lamec": {
+  "nome": "Colégio Lamec",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Frente pelas fotos; pátio e fundos supostos"
+ },
+ "umee-profa-maria-carmelita-proost-vilaca": {
+  "nome": "UMEE Maria Carmelita Proost Villaça",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Frente pelas fotos; pátio e fundos supostos"
+ },
+ "ume-doutor-porchat-assis": {
+  "nome": "UME Dr. Porchat de Assis",
+  "estado": "para aprovar",
+  "nota": "Lote 9. Frente pelas fotos; pátio e fundos supostos"
+ },
+ "escola-estadual-canada": {
+  "nome": "Colégio Canadá",
+  "estado": "para aprovar",
+  "nota": "Lote 10. Frente por quatro fotos; fundos supostos"
+ },
+ "escola-municipal-lourdes-ortiz": {
+  "nome": "Escola Lourdes Ortiz",
+  "estado": "para aprovar",
+  "nota": "Lote 10. Frente por fotos de 2007; fundos supostos"
+ },
+ "ume-paulo-gomes-barbosa": {
+  "nome": "Escola Paulo Gomes Barbosa",
+  "estado": "para aprovar",
+  "nota": "Lote 11. Frente, lateral, quadra e parquinho por fotos da Prefeitura; platô, fundos e disposição da horta supostos"
+ },
+ "escola-verde-canal-6": {
+  "nome": "Escola Verde",
+  "estado": "para aprovar",
+  "nota": "Lote 12. Fotos e isométricas do projeto enviadas pela pessoa; fundo do lote encurtado, casa vizinha simplificada"
+ },
+ "complexo-hospitalar-dos-estivadores": {
+  "nome": "Hospital dos Estivadores",
+  "estado": "para aprovar",
+  "nota": "Lote 13. Posição e planta do OpenStreetMap (o ponto do CSV fica a cerca de 1 km); alturas, fundos e térreo aproximados. Prédio de 45 m ao norte não existe nas fotos aéreas: baixado para 7 m"
+ },
+ "upa-zona-leste": {
+  "nome": "UPA Zona Leste",
+  "estado": "para aprovar",
+  "nota": "Lote 13. Lugar pelo endereço (Praça Visconde de Ouro Preto); o ponto do CSV fica a cerca de 1 km. Tamanho e alturas estimados; a quadra coberta da praça é suposição a partir do telhado branco do satélite"
+ },
+ "upa-central": {
+  "nome": "UPA Central",
+  "estado": "para aprovar",
+  "nota": "Lote 13. Lugar pelo endereço (Joaquim Távora, 260); o ponto do CSV fica a cerca de 1 km. Medidas, fundos e lateral da Rua São Paulo estimados"
+ },
+ "upa-zona-noroeste": {
+  "nome": "UPA Zona Noroeste",
+  "estado": "para aprovar",
+  "nota": "Lote 13. Lugar pelo endereço (Jovino de Melo, 927); o ponto do CSV fica a cerca de 1 km. Medidas, lateral e fundos estimados"
+ },
+ "policlinica-ponta-da-praia": {
+  "nome": "Policlínica da Ponta da Praia",
+  "estado": "para aprovar",
+  "nota": "Lote 14. Contorno do OpenStreetMap na Praça 1º de Maio; alturas e fundos estimados. Piscina, quadra e coberta da praça só pelo satélite"
+ },
+ "policlinica-embare": {
+  "nome": "Policlínica Embaré",
+  "estado": "para aprovar",
+  "nota": "Lote 14. Contorno do OpenStreetMap; só a frente tem foto. Quadra e caminhos da praça supostos pelo satélite"
+ },
+ "policlinica-conselheiro-nebias": {
+  "nome": "Policlínica Conselheiro Nébias",
+  "estado": "para aprovar",
+  "nota": "Lote 14. Lote estimado entre os números 457 e 469, pelo pátio claro e o prédio alto ao sul; fundos estimados"
+ },
+ "policlinica-gonzaga": {
+  "nome": "Policlínica Gonzaga",
+  "estado": "para aprovar",
+  "nota": "Lote 14. Rua Assis Corrêa, 17; fundos e quintal estimados"
+ },
+ "policlinica-vila-mathias": {
+  "nome": "Policlínica Vila Mathias",
+  "estado": "para aprovar",
+  "nota": "Lote 14. Rua Xavier Pinheiro, 284; uma foto só; fundos estimados"
+ },
+ "policlinica-monte-serrat": {
+  "nome": "Policlínica Monte Serrat",
+  "estado": "para aprovar",
+  "nota": "Lote 15. Praça Correa de Melo; lote deduzido das fotos e do telhado no satélite; fundos estimados"
+ },
+ "policlinica-nova-cintra": {
+  "nome": "Policlínica Nova Cintra",
+  "estado": "para aprovar",
+  "nota": "Lote 15. Contorno do OpenStreetMap; fundos estimados"
+ },
+ "policlinica-jabaquara": {
+  "nome": "Policlínica Jabaquara",
+  "estado": "para aprovar",
+  "nota": "Lote 15. Rua Vasco da Gama, 32; contorno do OpenStreetMap; laterais estimadas"
+ },
+ "instituto-da-mulher-e-gestante": {
+  "nome": "Instituto da Mulher e Gestante",
+  "estado": "para aprovar",
+  "nota": "Lote 15. Av. Conselheiro Nébias, 455; ao lado da policlínica; fundos estimados"
+ }
+}

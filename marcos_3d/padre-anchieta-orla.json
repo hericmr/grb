@@ -1,0 +1,97 @@
+{
+ "slug_asset": "padre-anchieta-orla",
+ "titulo": "Padre Anchieta",
+ "centro": [
+  3243.0,
+  6071.0
+ ],
+ "giro_graus": 90.0,
+ "raio_visivel": 320,
+ "raio_colisao": 10,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0.8,
+   5.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -2,
+   7
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   7,
+   7
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 0.85
+  },
+  {
+   "tipo": "circ",
+   "x": 0.55,
+   "y": 1.95,
+   "r": 0.697
+  },
+  {
+   "tipo": "circ",
+   "x": 2.25,
+   "y": 0.75,
+   "r": 0.977
+  },
+  {
+   "tipo": "circ",
+   "x": -1.45,
+   "y": -1.7,
+   "r": 0.25
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "anchieta_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "anchieta_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "anchieta_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

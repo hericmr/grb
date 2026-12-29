@@ -1,0 +1,88 @@
+{
+ "slug_asset": "centenario-do-porto",
+ "titulo": "I Centenário do Porto de Santos",
+ "centro": [
+  3080.0,
+  2795.0
+ ],
+ "giro_graus": 300.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.8,
+   4.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   4.0,
+   6.0
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   7,
+   4
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.35,
+   "l": 1.5,
+   "w": 5.9
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "cporto_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_paralelepipedo",
+   "escala_uv": -1.1
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.5,
+    2.52
+   ],
+   "b": [
+    0.5,
+    2.52
+   ],
+   "z0": 0.2,
+   "z1": 0.62,
+   "tex": "nm_cporto",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.02
+  },
+  {
+   "tipo": "malha",
+   "arq": "cporto_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

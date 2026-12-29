@@ -1,0 +1,174 @@
+{
+ "slug_asset": "luiz-la-scala",
+ "titulo": "Luiz La Scala",
+ "centro": [
+  3249.5,
+  6189.0
+ ],
+ "giro_graus": 270.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   1.2,
+   2.5
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   7.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": -3.574,
+   "y": -0.828,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": -2.834,
+   "y": -2.057,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": -1.564,
+   "y": -2.9,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": 1.564,
+   "y": -2.9,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": 2.834,
+   "y": -2.057,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": 3.574,
+   "y": -0.828,
+   "l": 0.6,
+   "w": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -2.756,
+   "y": -1.241,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -1.891,
+   "y": -2.132,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 1.891,
+   "y": -2.132,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 2.756,
+   "y": -1.241,
+   "r": 0.6
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -1.6,
+   "l": 0.96,
+   "w": 0.8
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "lascala_tijolo",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_tijolo",
+   "escala_uv": 0.8
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    -0.33,
+    -1.25
+   ],
+   "b": [
+    0.33,
+    -1.25
+   ],
+   "z0": 0.72,
+   "z1": 1.2,
+   "tex": "nm_lascala",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.014
+  },
+  {
+   "tipo": "malha",
+   "arq": "lascala_busto",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "lascala_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "lascala_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

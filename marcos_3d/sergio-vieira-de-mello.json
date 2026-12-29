@@ -1,0 +1,98 @@
+{
+ "slug_asset": "sergio-vieira-de-mello",
+ "titulo": "Espaço das Cidades-irmãs Sérgio Vieira de Mello",
+ "centro": [
+  -298.0,
+  4169.0
+ ],
+ "giro_graus": 184.0,
+ "raio_visivel": 340,
+ "raio_colisao": 14,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   0,
+   5.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -3,
+   9
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   9,
+   10
+  ],
+  "foto_iso_altura": 6
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.375,
+   "l": 15.4,
+   "w": 3.65
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": 2.75,
+   "l": 14.4,
+   "w": 0.7
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "smello_painel",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_ripas",
+   "escala_uv": 1.4
+  },
+  {
+   "tipo": "malha",
+   "arq": "smello_bronze",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "smello_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "smello_agua",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  }
+ ]
+}

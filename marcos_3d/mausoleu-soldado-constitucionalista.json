@@ -1,0 +1,308 @@
+{
+ "slug_asset": "mausoleu-soldado-constitucionalista",
+ "titulo": "Mausoléu do Soldado Constitucionalista (Praça José Bonifácio)",
+ "centro": [
+  1548,
+  663
+ ],
+ "giro_graus": 6.0,
+ "raio_visivel": 520,
+ "raio_colisao": 60,
+ "distancia_lod": 110,
+ "excluir_pontos": [
+  [
+   1541,
+   705
+  ]
+ ],
+ "sem_arvores": [
+  [
+   0,
+   0,
+   14
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   3,
+   8
+  ],
+  "park_local": [
+   0,
+   58
+  ],
+  "foto_frente_local": [
+   -7,
+   10
+  ],
+  "foto_frente_altura": 2,
+  "foto_iso_local": [
+   14,
+   16
+  ],
+  "foto_iso_altura": 12
+ },
+ "colisao": [
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.3,
+   "l": 7.0,
+   "w": 8.8
+  },
+  {
+   "tipo": "ret",
+   "x": 0.0,
+   "y": -0.1,
+   "l": 2,
+   "w": 3.7
+  },
+  {
+   "tipo": "circ",
+   "x": -5.6,
+   "y": 4.6,
+   "r": 0.15
+  },
+  {
+   "tipo": "circ",
+   "x": -6.8,
+   "y": 4.6,
+   "r": 0.15
+  },
+  {
+   "tipo": "circ",
+   "x": 5.6,
+   "y": 4.6,
+   "r": 0.15
+  },
+  {
+   "tipo": "circ",
+   "x": -12.536,
+   "y": 0.312,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 9.359,
+   "y": 1.027,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -1.583,
+   "y": 13.64,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": 1.771,
+   "y": -11.85,
+   "r": 0.6
+  },
+  {
+   "tipo": "circ",
+   "x": -30.564,
+   "y": -22.931,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -18.263,
+   "y": -30.257,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -7.899,
+   "y": -27.324,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 1.732,
+   "y": -31.353,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 12.567,
+   "y": -33.497,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 22.25,
+   "y": -27.476,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -26.798,
+   "y": -6.233,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -36.902,
+   "y": 2.873,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -30.466,
+   "y": 16.274,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -21.461,
+   "y": 6.278,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 19.314,
+   "y": 1.992,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 28.79,
+   "y": -13.081,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 30.355,
+   "y": 20.942,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 1.305,
+   "y": 21.984,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -10.578,
+   "y": 33.288,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 13.813,
+   "y": 35.752,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -17.904,
+   "y": 20.986,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": 22.244,
+   "y": 10.734,
+   "r": 0.8
+  },
+  {
+   "tipo": "circ",
+   "x": -18.579,
+   "y": -14.135,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": 13.454,
+   "y": -15.491,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": 14.81,
+   "y": 16.543,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": -16.333,
+   "y": 16.799,
+   "r": 0.16
+  },
+  {
+   "tipo": "circ",
+   "x": 27.109,
+   "y": 28.321,
+   "r": 0.6
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "malha",
+   "arq": "mausoleu_piso",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "tex": "nm_r_mosaico",
+   "escala_uv": -1.6
+  },
+  {
+   "tipo": "painel",
+   "a": [
+    26.779,
+    28.631
+   ],
+   "b": [
+    27.439,
+    28.631
+   ],
+   "z0": 0.85,
+   "z1": 1.22,
+   "tex": "nm_ariosto",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.13
+  },
+  {
+   "tipo": "malha",
+   "arq": "mausoleu_bronze_a",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "mausoleu_bronze_b",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "mausoleu_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "malha",
+   "arq": "mausoleu_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

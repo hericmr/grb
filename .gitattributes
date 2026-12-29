@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bin binary
+*.npy binary
+*.gz binary
+*.wav binary
+*_gerados.h linguist-generated
+*_geradas.h linguist-generated
+marcos_3d/** linguist-generated
+deps/** linguist-vendored

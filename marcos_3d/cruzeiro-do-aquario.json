@@ -1,0 +1,108 @@
+{
+ "slug_asset": "cruzeiro-do-aquario",
+ "titulo": "Cruzeiro do Aquário",
+ "centro": [
+  3220.5,
+  6100.5
+ ],
+ "giro_graus": 270.0,
+ "raio_visivel": 260,
+ "raio_colisao": 8,
+ "distancia_lod": 90,
+ "sem_arvores": [
+  [
+   0,
+   0,
+   3
+  ]
+ ],
+ "spawn": {
+  "pos_local": [
+   2.6,
+   4.2
+  ],
+  "park_local": [
+   0,
+   14
+  ],
+  "foto_frente_local": [
+   -1.5,
+   5.5
+  ],
+  "foto_frente_altura": 1.8,
+  "foto_iso_local": [
+   6,
+   8
+  ],
+  "foto_iso_altura": 5
+ },
+ "colisao": [
+  {
+   "tipo": "circ",
+   "x": 0,
+   "y": 0,
+   "r": 2.35
+  },
+  {
+   "tipo": "circ",
+   "x": -4.6,
+   "y": -1.6,
+   "r": 0.7
+  },
+  {
+   "tipo": "circ",
+   "x": 4.6,
+   "y": -2.0,
+   "r": 0.7
+  }
+ ],
+ "pecas": [
+  {
+   "tipo": "painel",
+   "a": [
+    -0.28,
+    0.262
+   ],
+   "b": [
+    0.28,
+    0.262
+   ],
+   "z0": 1.62,
+   "z1": 2.02,
+   "tex": "nm_cruzeiro",
+   "u1": 1.0,
+   "v0": 1.0,
+   "off": 0.014
+  },
+  {
+   "tipo": "malha",
+   "arq": "cruzeiro_cristo",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "cruzeiro_pedra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": false
+  },
+  {
+   "tipo": "malha",
+   "arq": "cruzeiro_plantas",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "escala": 1,
+   "somente_perto": true
+  }
+ ]
+}

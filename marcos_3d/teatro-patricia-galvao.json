@@ -1,0 +1,26 @@
+{
+  "id_cartografia": "48",
+  "slug_asset": "teatro-patricia-galvao",
+  "titulo": "Teatro Patrícia Galvão",
+  "centro": [769.2, 1462.0],
+  "giro_graus": 187.0,
+  "raio_visivel": 600,
+  "raio_colisao": 55,
+  "distancia_lod": 190,
+  "excluir_pontos": [[769.16, 1459.60], [722.96, 1524.55]],
+  "sem_arvores": [[0, 26, 14], [14, 34, 10]],
+  "spawn": {
+    "pos_local": [0, 34.0],
+    "park_local": [14.0, 35.0],
+    "foto_frente_local": [-2.0, 44.0],
+    "foto_frente_altura": 9.5,
+    "foto_iso_local": [36.0, 46.0],
+    "foto_iso_altura": 26.0
+  },
+  "colisao": [
+    {"tipo": "ret", "x": 0, "y": -1.0, "l": 48.5, "w": 42.5}
+  ],
+  "pecas": [
+    {"tipo": "teatro_patricia"}
+  ]
+}
